@@ -1,0 +1,13 @@
+Variable,Availability,Policy
+sales,Historical target only,Never use contemporaneous target as input
+onpromotion,Provided future promotion schedule,Use when schedule is known
+Store metadata,Static metadata,Allowed subject to availability
+Calendar features,Known future dates,Allowed
+Scheduled holidays,Known calendar information,Use when known at forecast origin
+Special events,May be unknown in advance,Exclude unless known at forecast origin
+Oil prices,Historical observations,Use forecast-origin-safe historical values
+Transactions,Historical observations,Use forecast-origin-safe lag features
+Sales lags,Historical observations,Use only sales available at forecast origin
+Rolling statistics,Historical observations,Exclude current and future target values
+id,Record identifier,Exclude from model predictors
+partition,Evaluation metadata,Exclude from model predictors

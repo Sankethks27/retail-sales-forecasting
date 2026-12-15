@@ -1,0 +1,13 @@
+Dataset,Rows,Columns,Missing_Values,Duplicate_Rows,Memory_MB
+train_processed.parquet,3000888,30,0,0,145.95686149597168
+test_processed.parquet,28512,29,0,0,1.1705818176269531
+stores_clean.parquet,54,5,0,0,0.0011129379272460938
+oil_daily.parquet,1704,5,532,0,0.053752899169921875
+holidays_clean.parquet,338,12,0,0,0.02888774871826172
+store_holiday_calendar.parquet,92016,11,0,0,1.6674385070800781
+transactions_clean.parquet,83488,3,0,0,1.1148109436035156
+transaction_calendar.parquet,92016,5,8528,0,2.9804420471191406
+calendar.parquet,1704,4,0,0,0.018001556396484375
+daily_sales.parquet,1688,5,12,0,0.053249359130859375
+store_daily_sales.parquet,90936,4,0,0,2.428253173828125
+family_daily_sales.parquet,55572,4,0,0,1.4315299987792969

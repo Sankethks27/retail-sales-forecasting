@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![Project](https://img.shields.io/badge/Project-04-purple)
-![Version](https://img.shields.io/badge/Version-0.1.0-orange)
+![Version](https://img.shields.io/badge/Version-0.2.0-orange)
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 
 ## Project Overview
@@ -74,7 +74,7 @@ Dataset use is subject to the original competition rules.
 | Day | Task | Status |
 |---|---|---|
 | Day 1 | Project setup and data understanding | Completed |
-| Day 2 | Data cleaning and preprocessing | Upcoming |
+| Day 2 | Data cleaning and preprocessing | Completed |
 | Day 3 | Exploratory data analysis | Upcoming |
 | Day 4 | Time series feature engineering | Upcoming |
 | Day 5 | Statistical forecasting | Upcoming |
@@ -119,6 +119,77 @@ Day 1 includes:
 ### Day 1 Validation
 
 ![Validation Dashboard](images/07_day1_validation_dashboard.png)
+
+## Day 2 – Data Cleaning and Time Series Preprocessing
+
+Day 2 focuses on preparing clean, validated and
+chronologically structured retail sales datasets.
+
+### Preprocessing Activities
+
+- Raw dataset integrity verification using SHA-256.
+- Historical sales validation.
+- Future forecasting input validation.
+- Calendar gap investigation.
+- Zero-sales preservation.
+- Store metadata cleaning.
+- Missing oil price treatment using forward filling.
+- Transferred holiday processing.
+- Geographic holiday matching.
+- Transaction coverage analysis.
+- Validated supplementary dataset integration.
+- Calendar feature generation.
+- Chronological data partitioning.
+- Data leakage prevention.
+- Memory optimization.
+- Parquet dataset generation.
+
+### Chronological Data Partitions
+
+| Partition | Start | End |
+|---|---|---|
+| Development | 2013-01-01 | 2017-07-14 |
+| Validation | 2017-07-15 | 2017-07-30 |
+| Independent Holdout | 2017-07-31 | 2017-08-15 |
+| Future Forecast | 2017-08-16 | 2017-08-31 |
+
+### Processed Datasets
+
+Twelve processed Parquet datasets support subsequent
+exploratory analysis, statistical forecasting and
+machine learning development.
+
+### Zero-Sales Analysis
+
+![Zero Sales](images/08_zero_sales_analysis.png)
+
+### Oil Price Cleaning
+
+![Oil Price Cleaning](images/09_oil_price_cleaning.png)
+
+### Holiday and Event Distribution
+
+![Holiday Events](images/10_holiday_event_distribution.png)
+
+### Chronological Partitions
+
+![Chronological Partitions](images/11_chronological_partitions.png)
+
+### Day 2 Validation
+
+![Day 2 Validation](images/13_day2_validation_dashboard.png)
+
+### Data Leakage Prevention
+
+Forecasting inputs must contain only information
+available at the forecast origin.
+
+Unknown future transaction counts, realized future
+oil prices and future target observations are excluded
+from forecasting predictors.
+
+The independent holdout period is reserved for
+final model evaluation.
 
 ## Technologies
 

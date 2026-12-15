@@ -1,0 +1,10 @@
+Validation_Check,Passed
+Development precedes validation,True
+Validation precedes holdout,True
+Holdout precedes future,True
+Development and validation do not overlap,True
+Validation and holdout do not overlap,True
+Validation horizon is 16 days,True
+Holdout horizon is 16 days,True
+Future horizon is 16 days,True
+Each historical date has one partition,True

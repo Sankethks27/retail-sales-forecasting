@@ -1,0 +1,10 @@
+Validation_Check,Passed
+Historical rows preserved,True
+Future rows preserved,True
+Historical IDs unique,True
+Future IDs unique,True
+Historical business keys unique,True
+Future business keys unique,True
+Historical sales preserved,True
+Zero-sales observations preserved,True
+Future target excluded,True

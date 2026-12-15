@@ -1,0 +1,92 @@
+{
+    "project": "Retail Sales Forecasting",
+    "project_number": 4,
+    "author": "Sanketh",
+    "day": 2,
+    "project_version": "0.2.0",
+    "generated_at_utc": "2026-12-15T10:57:32.895778+00:00",
+    "python_version": "3.14.3",
+    "datasets": {
+        "source_files": 7,
+        "historical_rows": 3000888,
+        "future_rows": 28512,
+        "historical_columns": 30,
+        "future_columns": 29,
+        "processed_files": 12,
+        "stores": 54,
+        "product_families": 33
+    },
+    "cleaning": {
+        "original_sales_total": 1073644952.2030684,
+        "processed_sales_total": 1073644952.2030685,
+        "zero_sales_preserved": 939130,
+        "missing_calendar_dates": 4,
+        "transferred_original_holidays": 12,
+        "remaining_missing_oil_prices": 1,
+        "raw_files_unchanged": true
+    },
+    "partitions": {
+        "development_end": "2017-07-14",
+        "validation_start": "2017-07-15",
+        "validation_end": "2017-07-30",
+        "holdout_start": "2017-07-31",
+        "holdout_end": "2017-08-15",
+        "future_start": "2017-08-16",
+        "future_end": "2017-08-31",
+        "forecast_horizon_days": 16
+    },
+    "artifacts": {
+        "processed_datasets": [
+            "train_processed.parquet",
+            "test_processed.parquet",
+            "stores_clean.parquet",
+            "oil_daily.parquet",
+            "holidays_clean.parquet",
+            "store_holiday_calendar.parquet",
+            "transactions_clean.parquet",
+            "transaction_calendar.parquet",
+            "calendar.parquet",
+            "daily_sales.parquet",
+            "store_daily_sales.parquet",
+            "family_daily_sales.parquet"
+        ],
+        "reports_generated": 18,
+        "visualizations_generated": 6
+    },
+    "validation": {
+        "total_checks": 28,
+        "passed_checks": 28,
+        "failed_checks": 0,
+        "checks": {
+            "Day 1 completed": true,
+            "Seven source datasets loaded": true,
+            "Raw source files unchanged": true,
+            "Historical row count preserved": true,
+            "Future row count preserved": true,
+            "Historical IDs unique": true,
+            "Future IDs unique": true,
+            "Historical business keys unique": true,
+            "Future business keys unique": true,
+            "Historical target non-negative": true,
+            "Historical target finite": true,
+            "Historical target complete": true,
+            "Original sales quantity preserved": true,
+            "Zero-sales observations preserved": true,
+            "Future target excluded": true,
+            "Store metadata complete": true,
+            "Transferred original holidays excluded": true,
+            "Holiday calendar keys unique": true,
+            "Oil prices forward-filled only": true,
+            "Missing transaction observations preserved": true,
+            "Merge validation passed": true,
+            "Temporal validation passed": true,
+            "Aggregation validation passed": true,
+            "Calendar gaps preserved": true,
+            "Twelve processed datasets saved": true,
+            "Processed file row counts valid": true,
+            "Historical and future feature schemas match": true,
+            "Contemporaneous transaction and oil values excluded": true
+        }
+    },
+    "status": "Completed"
+}

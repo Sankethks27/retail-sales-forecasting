@@ -1,0 +1,13 @@
+Filename,Rows,Expected_Rows,Columns,Size_MB,Exists,Row_Count_Valid
+train_processed.parquet,3000888,3000888,30,22.11254596710205,True,True
+test_processed.parquet,28512,28512,29,0.2002706527709961,True,True
+stores_clean.parquet,54,54,5,0.004336357116699219,True,True
+oil_daily.parquet,1704,1704,5,0.03586101531982422,True,True
+holidays_clean.parquet,338,338,12,0.011582374572753906,True,True
+store_holiday_calendar.parquet,92016,92016,11,0.03175544738769531,True,True
+transactions_clean.parquet,83488,83488,3,0.2658090591430664,True,True
+transaction_calendar.parquet,92016,92016,5,0.17310810089111328,True,True
+calendar.parquet,1704,1704,4,0.016503334045410156,True,True
+daily_sales.parquet,1688,1688,5,0.038578033447265625,True,True
+store_daily_sales.parquet,90936,90936,4,0.8350276947021484,True,True
+family_daily_sales.parquet,55572,55572,4,0.32094669342041016,True,True

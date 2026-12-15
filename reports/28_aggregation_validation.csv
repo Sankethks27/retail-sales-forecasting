@@ -1,0 +1,5 @@
+Dataset,Rows,Total_Sales,Sales_Preserved
+Historical store-product,3000888,1073644952.2030685,True
+Overall daily,1688,1073644952.2030685,True
+Store daily,90936,1073644952.2030685,True
+Product-family daily,55572,1073644952.2030685,True

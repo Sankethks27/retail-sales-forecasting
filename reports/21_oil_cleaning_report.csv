@@ -1,0 +1,7 @@
+Metric,Value
+Original oil rows,1218
+Original missing oil prices,43
+Daily calendar rows,1704
+Missing before forward fill,529
+Missing after forward fill,1
+Missing prior-day oil prices,2

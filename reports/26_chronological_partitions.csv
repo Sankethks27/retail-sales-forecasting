@@ -1,0 +1,5 @@
+partition,Rows,Start_Date,End_Date,Observed_Dates
+development,2943864,2013-01-01,2017-07-14,1652
+holdout,28512,2017-07-31,2017-08-15,16
+validation,28512,2017-07-15,2017-07-30,16
+future,28512,2017-08-16,2017-08-31,16

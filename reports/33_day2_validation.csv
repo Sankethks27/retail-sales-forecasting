@@ -1,0 +1,29 @@
+Validation_Check,Passed,Status
+Day 1 completed,True,Passed
+Seven source datasets loaded,True,Passed
+Raw source files unchanged,True,Passed
+Historical row count preserved,True,Passed
+Future row count preserved,True,Passed
+Historical IDs unique,True,Passed
+Future IDs unique,True,Passed
+Historical business keys unique,True,Passed
+Future business keys unique,True,Passed
+Historical target non-negative,True,Passed
+Historical target finite,True,Passed
+Historical target complete,True,Passed
+Original sales quantity preserved,True,Passed
+Zero-sales observations preserved,True,Passed
+Future target excluded,True,Passed
+Store metadata complete,True,Passed
+Transferred original holidays excluded,True,Passed
+Holiday calendar keys unique,True,Passed
+Oil prices forward-filled only,True,Passed
+Missing transaction observations preserved,True,Passed
+Merge validation passed,True,Passed
+Temporal validation passed,True,Passed
+Aggregation validation passed,True,Passed
+Calendar gaps preserved,True,Passed
+Twelve processed datasets saved,True,Passed
+Processed file row counts valid,True,Passed
+Historical and future feature schemas match,True,Passed
+Contemporaneous transaction and oil values excluded,True,Passed
