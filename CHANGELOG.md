@@ -54,6 +54,43 @@ All notable project changes will be documented in this file.
 - Updated project dependencies with PyArrow.
 - Updated README with preprocessing documentation.
 
+## [0.3.0] - Day 3
+
+### Added
+
+- Development-only exploratory data analysis.
+- Sales target distribution analysis.
+- Historical sales trend analysis.
+- Rolling average analysis.
+- Monthly and yearly sales analysis.
+- Weekly and annual seasonality analysis.
+- Calendar seasonality heatmap.
+- Store and product-family performance analysis.
+- Product-family Pareto analysis.
+- Geographical sales analysis.
+- Store type and cluster analysis.
+- Promotion and holiday analysis.
+- Payday and weekend analysis.
+- Oil price and transaction correlation analysis.
+- Robust STL seasonal decomposition.
+- Trend and seasonal strength estimation.
+- Augmented Dickey-Fuller stationarity tests.
+- First-order and seasonal differencing.
+- Autocorrelation and partial autocorrelation.
+- Unusual historical demand detection.
+- Intermittent demand analysis.
+- Automated business insight generation.
+- Forecasting feature recommendations.
+- Exploratory analysis documentation.
+- Day 3 validation dashboard.
+- Machine-readable Day 3 summary.
+
+### Changed
+
+- Project version updated to 0.3.0.
+- Added Statsmodels to project dependencies.
+- Updated README with exploratory analysis findings.
+
 ### Next
 
-Day 3 – Exploratory Data Analysis and Seasonality Analysis.
+Day 4 – Time Series Feature Engineering.

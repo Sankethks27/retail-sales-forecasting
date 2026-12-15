@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![Project](https://img.shields.io/badge/Project-04-purple)
-![Version](https://img.shields.io/badge/Version-0.2.0-orange)
+![Version](https://img.shields.io/badge/Version-0.3.0-orange)
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 
 ## Project Overview
@@ -75,7 +75,7 @@ Dataset use is subject to the original competition rules.
 |---|---|---|
 | Day 1 | Project setup and data understanding | Completed |
 | Day 2 | Data cleaning and preprocessing | Completed |
-| Day 3 | Exploratory data analysis | Upcoming |
+| Day 3 | Exploratory data analysis | Completed |
 | Day 4 | Time series feature engineering | Upcoming |
 | Day 5 | Statistical forecasting | Upcoming |
 | Day 6 | Machine learning forecasting | Upcoming |
@@ -190,6 +190,109 @@ from forecasting predictors.
 
 The independent holdout period is reserved for
 final model evaluation.
+
+## Day 3 – Exploratory Data Analysis and Seasonality
+
+Day 3 investigates historical retail demand patterns,
+business relationships and statistical time series
+characteristics.
+
+### Analysis Scope
+
+The exploratory analysis uses only the development
+partition containing 2,943,864 historical sales
+observations across 54 stores and 33 product families.
+
+Validation and independent holdout targets are excluded
+from exploratory feature selection.
+
+### Exploratory Analysis
+
+- Historical sales distribution.
+- Daily, monthly and yearly sales trends.
+- Seven-day and thirty-day rolling averages.
+- Weekly and annual seasonality.
+- Store performance analysis.
+- Product-family demand analysis.
+- Product-family sales concentration.
+- Geographical sales analysis.
+- Store type and cluster analysis.
+- Promotion and holiday relationships.
+- Payday and weekend analysis.
+- Oil price and transaction relationships.
+- Correlation analysis.
+- Robust STL seasonal decomposition.
+- Trend and seasonal strength estimation.
+- Augmented Dickey-Fuller stationarity testing.
+- Time series differencing.
+- Autocorrelation and partial autocorrelation.
+- Unusual demand detection.
+- Intermittent demand analysis.
+
+### Historical Sales Trends
+
+![Historical Sales Trend](images/15_historical_sales_trend.png)
+
+### Weekly Seasonality
+
+![Weekly Seasonality](images/18_weekly_seasonality.png)
+
+### Annual Seasonality
+
+![Annual Seasonality](images/19_annual_seasonality.png)
+
+### Seasonality Heatmap
+
+![Seasonality Heatmap](images/20_seasonality_heatmap.png)
+
+### Product-Family Performance
+
+![Product Performance](images/22_product_family_performance.png)
+
+### Promotion Analysis
+
+![Promotion Analysis](images/26_promotion_analysis.png)
+
+### Correlation Analysis
+
+![Correlation Heatmap](images/32_daily_correlation_heatmap.png)
+
+### STL Seasonal Decomposition
+
+![STL Decomposition](images/33_stl_decomposition.png)
+
+### Autocorrelation Analysis
+
+![ACF and PACF](images/36_acf_pacf_analysis.png)
+
+### Intermittent Demand
+
+![Intermittent Demand](images/39_intermittent_demand_analysis.png)
+
+### Business Insights
+
+Detailed data-driven findings are available in:
+
+- [EDA Findings](docs/eda_findings.md)
+- [Business Insights](reports/65_day3_business_insights.csv)
+- [Feature Recommendations](reports/66_feature_engineering_recommendations.csv)
+
+### Day 3 Validation
+
+![Day 3 Validation](images/40_day3_validation_dashboard.png)
+
+### Forecasting Preparation
+
+Exploratory findings guide the selection of calendar
+features, cyclical features, historical sales lags,
+rolling statistics, promotions and supplementary
+historical variables.
+
+All target-derived features must respect the forecast
+origin and the sixteen-day forecasting horizon.
+
+Observational relationships are not interpreted as
+causal effects.
 
 ## Technologies
 

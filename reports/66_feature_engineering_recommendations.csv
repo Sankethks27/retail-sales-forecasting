@@ -1,0 +1,13 @@
+Feature_Group,Candidate_Features,Priority,Leakage_Policy
+Calendar,"Day of week, month, quarter, week of year",High,Known future dates
+Cyclical,Weekly and annual sine/cosine,High,Known future dates
+Sales Lags,"1, 7, 14, 16, 21, 28, 56, 364 days",High,Origin-safe or recursive
+Rolling Statistics,"7, 14, 28, 56-day mean and standard deviation",High,Available historical targets only
+Promotions,Quantity and indicator,High,Known schedules only
+Store Metadata,"Store, city, state, type, cluster",High,Static metadata
+Product Family,Categorical encoding,High,Known product information
+Holidays,"National, regional, local",Medium,Known events only
+Payday,Mid-month and month-end,Medium,Known calendar
+Oil Prices,Historical lags and rolling averages,Experimental,Exclude future realized prices
+Transactions,Historical store-level lags,Experimental,Exclude future realized counts
+Demand History,Zero-sales frequency and demand level,High,Historical observations only

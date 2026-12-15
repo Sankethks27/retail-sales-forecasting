@@ -1,0 +1,5 @@
+Indicator,Value,Observations,Average_Sales,Median_Sales
+is_payday,0,2751408,355.27450897532026,10.0
+is_payday,1,192456,358.96318319804317,11.0
+is_weekend,0,2104542,319.44836702718607,10.0
+is_weekend,1,839322,445.951898480205,13.0
