@@ -1,0 +1,6 @@
+Dataset,Start_Date,End_Date,Unique_Dates,Calendar_Days,Unobserved_Calendar_Days
+train,2013-01-01,2017-08-15,1684,1688,4
+test,2017-08-16,2017-08-31,16,16,0
+transactions,2013-01-01,2017-08-15,1682,1688,6
+oil,2013-01-01,2017-08-31,1218,1704,486
+holidays_events,2012-03-02,2017-12-26,312,2126,1814

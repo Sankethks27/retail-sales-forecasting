@@ -1,0 +1,59 @@
+{
+    "project": "Retail Sales Forecasting",
+    "project_number": 4,
+    "author": "Sanketh",
+    "day": 1,
+    "project_version": "0.1.0",
+    "generated_at_utc": "2026-12-15T10:26:27.893293+00:00",
+    "python_version": "3.14.3",
+    "dataset": {
+        "name": "Corporacion Favorita Store Sales",
+        "source": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data",
+        "total_source_files": 7,
+        "historical_observations": 3000888,
+        "future_observations": 28512,
+        "stores": 54,
+        "product_families": 33,
+        "store_product_series": 1782
+    },
+    "time_series": {
+        "historical_start": "2013-01-01",
+        "historical_end": "2017-08-15",
+        "forecast_start": "2017-08-16",
+        "forecast_end": "2017-08-31",
+        "forecast_horizon_days": 16,
+        "missing_historical_calendar_dates": 4
+    },
+    "target": {
+        "column": "sales",
+        "unit": "Recorded sales quantity",
+        "zero_sales_percentage": 31.29506999261552,
+        "missing_values": 0,
+        "negative_values": 0
+    },
+    "validation": {
+        "total_checks": 18,
+        "passed_checks": 18,
+        "checks": {
+            "Seven source files available": true,
+            "Seven datasets loaded": true,
+            "All datasets contain observations": true,
+            "Expected dataset schemas": true,
+            "Expected historical observations": true,
+            "Expected future observations": true,
+            "Expected store count": true,
+            "Expected product family count": true,
+            "Expected store-product series count": true,
+            "Expected forecast horizon": true,
+            "Historical dates are valid": true,
+            "Future dates are valid": true,
+            "Historical target contains no missing values": true,
+            "Historical target contains finite values": true,
+            "Historical target is non-negative": true,
+            "Historical business keys are unique": true,
+            "Future business keys are unique": true,
+            "Dataset relationships are valid": true
+        }
+    },
+    "status": "Completed"
+}

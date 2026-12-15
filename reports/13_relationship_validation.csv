@@ -1,0 +1,10 @@
+Validation_Check,Passed,Status
+Training stores exist in metadata,True,Passed
+Future stores exist in metadata,True,Passed
+Future product families exist in training,True,Passed
+Transaction stores exist in metadata,True,Passed
+Training IDs are unique,True,Passed
+Future IDs are unique,True,Passed
+Training and future IDs do not overlap,True,Passed
+Sample submission IDs match future IDs,True,Passed
+Future dates occur after training dates,True,Passed

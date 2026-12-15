@@ -1,0 +1,103 @@
+# ==========================================
+# Python virtual environments
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python cache and compiled files
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Jupyter Notebook checkpoints
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# Dataset files
+# ==========================================
+
+data/raw/*
+data/interim/*
+data/processed/*
+data/forecast/*
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/forecast/.gitkeep
+
+# ==========================================
+# Machine learning model artifacts
+# ==========================================
+
+models/*
+!models/.gitkeep
+
+*.joblib
+*.pkl
+*.pickle
+*.cbm
+*.onnx
+
+# ==========================================
+# Environment variables and credentials
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+kaggle.json
+.streamlit/secrets.toml
+
+# ==========================================
+# IDE configuration
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+
+*.log
+*.tmp
+*.bak
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+
+.coverage
+htmlcov/
+coverage.xml
+
+# ==========================================
+# Compressed files
+# ==========================================
+
+*.zip
+*.tar
+*.gz
+*.7z

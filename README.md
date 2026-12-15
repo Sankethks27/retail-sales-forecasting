@@ -1,0 +1,165 @@
+# Retail Sales Forecasting
+
+## End-to-End Time Series Forecasting and Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![Project](https://img.shields.io/badge/Project-04-purple)
+![Version](https://img.shields.io/badge/Version-0.1.0-orange)
+![Status](https://img.shields.io/badge/Status-In_Development-yellow)
+
+## Project Overview
+
+This project develops an end-to-end retail sales forecasting
+solution using historical sales data, promotions, store
+information, holidays and external economic indicators.
+
+The project focuses on time series analysis, statistical
+forecasting, machine learning, model evaluation and
+interactive application deployment.
+
+## Business Problem
+
+Accurate retail sales forecasting supports inventory
+management, demand planning, promotional strategies
+and operational decision-making.
+
+## Dataset
+
+Corporacion Favorita Store Sales – Time Series Forecasting.
+
+[Official Dataset](https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data)
+
+| Attribute | Value |
+|---|---|
+| Historical records | 3,000,888 |
+| Future forecasting records | 28,512 |
+| Stores | 54 |
+| Product families | 33 |
+| Store-product series | 1,782 |
+| Historical period | January 2013 – August 2017 |
+| Forecast horizon | 16 days |
+| Target | sales |
+| Frequency | Daily |
+
+## Source Datasets
+
+- train.csv
+- test.csv
+- stores.csv
+- transactions.csv
+- oil.csv
+- holidays_events.csv
+- sample_submission.csv
+
+Raw datasets are excluded from version control.
+Download the original files from Kaggle and place them
+inside `data/raw/`.
+
+Dataset use is subject to the original competition rules.
+
+## Project Objectives
+
+- Understand historical retail sales patterns.
+- Analyze trends and seasonality.
+- Engineer time series forecasting features.
+- Compare statistical forecasting models.
+- Develop machine learning forecasting models.
+- Prevent temporal data leakage.
+- Perform chronological model validation.
+- Generate future sales forecasts.
+- Deploy an interactive forecasting application.
+
+## Project Roadmap
+
+| Day | Task | Status |
+|---|---|---|
+| Day 1 | Project setup and data understanding | Completed |
+| Day 2 | Data cleaning and preprocessing | Upcoming |
+| Day 3 | Exploratory data analysis | Upcoming |
+| Day 4 | Time series feature engineering | Upcoming |
+| Day 5 | Statistical forecasting | Upcoming |
+| Day 6 | Machine learning forecasting | Upcoming |
+| Day 7 | Hyperparameter optimization | Upcoming |
+| Day 8 | Final evaluation and forecasting | Upcoming |
+| Day 9 | Application development and deployment | Upcoming |
+| Day 10 | Final documentation and completion | Upcoming |
+
+## Day 1 – Data Understanding
+
+Day 1 includes:
+
+- Project environment configuration.
+- Dataset acquisition.
+- Source dataset validation.
+- Data type analysis.
+- Missing value analysis.
+- Duplicate analysis.
+- Calendar gap analysis.
+- Store-product series analysis.
+- Target variable analysis.
+- Promotion analysis.
+- Dataset relationship validation.
+
+### Historical Daily Sales
+
+![Historical Sales](images/01_historical_daily_sales.png)
+
+### Monthly Sales Overview
+
+![Monthly Sales](images/02_monthly_sales_overview.png)
+
+### Top Product Families
+
+![Product Families](images/03_top_product_families.png)
+
+### Forecasting Horizon
+
+![Forecast Horizon](images/06_forecasting_horizon.png)
+
+### Day 1 Validation
+
+![Validation Dashboard](images/07_day1_validation_dashboard.png)
+
+## Technologies
+
+Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn,
+Plotly, Scikit-learn, Jupyter Notebook, Git and GitHub.
+
+## Getting Started
+
+Create a virtual environment:
+
+```powershell
+python -m venv .venv
+```
+
+Activate the environment:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```powershell
+python -m pip install -r requirements-dev.txt
+```
+
+Download the original datasets from Kaggle and place
+them inside `data/raw/`.
+
+Open the first notebook:
+
+`notebooks/01_data_understanding.ipynb`
+
+## Author
+
+Sanketh
+
+Project 4 – Data Science and Machine Learning Portfolio
+
+## Disclaimer
+
+This project is intended for educational and portfolio
+demonstration purposes. Forecasts should not be used
+as guaranteed estimates of future retail demand.

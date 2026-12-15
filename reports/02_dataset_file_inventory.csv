@@ -1,0 +1,8 @@
+Filename,Exists,Size_MB,Status
+train.csv,True,116.1579,Available
+test.csv,True,0.9749,Available
+stores.csv,True,0.0013,Available
+transactions.csv,True,1.4807,Available
+oil.csv,True,0.0196,Available
+holidays_events.csv,True,0.0213,Available
+sample_submission.csv,True,0.3263,Available

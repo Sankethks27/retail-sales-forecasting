@@ -1,0 +1,19 @@
+Validation_Check,Passed,Status
+Seven source files available,True,Passed
+Seven datasets loaded,True,Passed
+All datasets contain observations,True,Passed
+Expected dataset schemas,True,Passed
+Expected historical observations,True,Passed
+Expected future observations,True,Passed
+Expected store count,True,Passed
+Expected product family count,True,Passed
+Expected store-product series count,True,Passed
+Expected forecast horizon,True,Passed
+Historical dates are valid,True,Passed
+Future dates are valid,True,Passed
+Historical target contains no missing values,True,Passed
+Historical target contains finite values,True,Passed
+Historical target is non-negative,True,Passed
+Historical business keys are unique,True,Passed
+Future business keys are unique,True,Passed
+Dataset relationships are valid,True,Passed

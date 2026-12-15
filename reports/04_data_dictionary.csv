@@ -1,0 +1,25 @@
+Dataset,Column,Description
+train/test,id,Unique record identifier
+train/test,date,Observation date
+train/test,store_nbr,Store identifier
+train/test,family,Product family
+train/test,onpromotion,Number of promoted items
+train,sales,Recorded sales quantity
+stores,store_nbr,Store identifier
+stores,city,Store city
+stores,state,Store state
+stores,type,Store classification
+stores,cluster,Store grouping
+transactions,date,Transaction date
+transactions,store_nbr,Store identifier
+transactions,transactions,Daily transaction count
+oil,date,Observation date
+oil,dcoilwtico,Daily WTI oil price
+holidays_events,date,Event date
+holidays_events,type,Event category
+holidays_events,locale,Geographic scope
+holidays_events,locale_name,Location
+holidays_events,description,Event description
+holidays_events,transferred,Transferred holiday flag
+sample_submission,id,Forecast record identifier
+sample_submission,sales,Forecast output field

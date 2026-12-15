@@ -1,0 +1,8 @@
+Dataset,Exact_Duplicates,Business_Key,Business_Key_Duplicates
+train,0,"date, store_nbr, family",0.0
+test,0,"date, store_nbr, family",0.0
+stores,0,store_nbr,0.0
+transactions,0,"date, store_nbr",0.0
+oil,0,date,0.0
+holidays_events,0,Not enforced,
+sample_submission,0,id,0.0
