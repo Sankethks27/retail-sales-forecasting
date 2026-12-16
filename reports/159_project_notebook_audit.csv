@@ -1,0 +1,11 @@
+day,notebook,cells,status
+1,notebooks/01_data_understanding.ipynb,56,Present
+2,notebooks/02_data_cleaning.ipynb,85,Present
+3,notebooks/03_exploratory_data_analysis.ipynb,85,Present
+4,notebooks/04_feature_engineering.ipynb,28,Present
+5,notebooks/05_baseline_forecasting.ipynb,29,Present
+6,notebooks/06_machine_learning_models.ipynb,29,Present
+7,notebooks/07_hyperparameter_tuning.ipynb,29,Present
+8,notebooks/08_final_forecasting.ipynb,28,Present
+9,notebooks/09_application_deployment.ipynb,22,Present
+10,notebooks/10_project_completion.ipynb,25,Present

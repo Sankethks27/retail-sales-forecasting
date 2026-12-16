@@ -1,0 +1,171 @@
+check,status
+Day 1 notebook exists,Passed
+Day 1 notebook is readable,Passed
+Day 2 notebook exists,Passed
+Day 2 notebook is readable,Passed
+Day 3 notebook exists,Passed
+Day 3 notebook is readable,Passed
+Day 4 notebook exists,Passed
+Day 4 notebook is readable,Passed
+Day 5 notebook exists,Passed
+Day 5 notebook is readable,Passed
+Day 6 notebook exists,Passed
+Day 6 notebook is readable,Passed
+Day 7 notebook exists,Passed
+Day 7 notebook is readable,Passed
+Day 8 notebook exists,Passed
+Day 8 notebook is readable,Passed
+Day 9 notebook exists,Passed
+Day 9 notebook is readable,Passed
+Day 10 notebook exists,Passed
+Day 10 notebook is readable,Passed
+Day 1 summary exists,Passed
+Day 2 summary exists,Passed
+Day 3 summary exists,Passed
+Day 4 summary exists,Passed
+Day 4 completed,Passed
+Day 4 all validations passed,Passed
+Day 5 summary exists,Passed
+Day 5 completed,Passed
+Day 5 all validations passed,Passed
+Day 6 summary exists,Passed
+Day 6 completed,Passed
+Day 6 all validations passed,Passed
+Day 7 summary exists,Passed
+Day 7 completed,Passed
+Day 7 all validations passed,Passed
+Day 8 summary exists,Passed
+Day 8 completed,Passed
+Day 8 all validations passed,Passed
+Day 9 summary exists,Passed
+Day 9 local verification complete,Passed
+Day 9 all validations passed,Passed
+Day 8 selection matches locked Day 7 decision,Passed
+Day 7 summary matches decision,Passed
+Champion metadata matches Day 7,Passed
+Holdout not used for selection,Passed
+Final forecast specification,Passed
+Day 9 forecast and champion agree,Passed
+Metadata artifact paths match local files,Passed
+Required artifact: data/forecast/final_forecast.parquet,Passed
+Required artifact: data/forecast/day8_holdout_predictions.parquet,Passed
+Required artifact: data/forecast/submission.csv,Passed
+Required artifact: models/final_retail_sales_model.joblib,Passed
+Required artifact: data/forecast/day7_validation_predictions.parquet,Passed
+Required artifact: data/raw/sample_submission.csv,Passed
+Required artifact: reports/132_holdout_model_performance.csv,Passed
+Required artifact: reports/136_future_daily_forecast.csv,Passed
+Required artifact: reports/137_future_store_forecast.csv,Passed
+Required artifact: reports/138_future_family_forecast.csv,Passed
+Required artifact: reports/140_final_artifact_manifest.csv,Passed
+Required artifact: reports/150_app_source_manifest.csv,Passed
+Required artifact: reports/152_app_page_validation.csv,Passed
+Required artifact: reports/153_app_interaction_validation.csv,Passed
+Required artifact: reports/155_cloud_publication_checklist.csv,Passed
+Day 8 manifest entry: final_forecast.parquet,Passed
+Day 8 hash: data/forecast/final_forecast.parquet,Passed
+Day 8 manifest entry: day8_holdout_predictions.parquet,Passed
+Day 8 hash: data/forecast/day8_holdout_predictions.parquet,Passed
+Day 8 manifest entry: submission.csv,Passed
+Day 8 hash: data/forecast/submission.csv,Passed
+Day 8 manifest entry: final_retail_sales_model.joblib,Passed
+Day 8 hash: models/final_retail_sales_model.joblib,Passed
+Day 8 manifest entry: 132_holdout_model_performance.csv,Passed
+Day 8 hash: reports/132_holdout_model_performance.csv,Passed
+Day 8 manifest entry: 136_future_daily_forecast.csv,Passed
+Day 8 hash: reports/136_future_daily_forecast.csv,Passed
+Day 8 manifest entry: 137_future_store_forecast.csv,Passed
+Day 8 hash: reports/137_future_store_forecast.csv,Passed
+Day 8 manifest entry: 138_future_family_forecast.csv,Passed
+Day 8 hash: reports/138_future_family_forecast.csv,Passed
+All six expected app files tracked by verification,Passed
+Day 9 manifest and summary agree,Passed
+Day 9 hash: app/app.py,Passed
+Day 9 hash: app/requirements.txt,Passed
+Day 9 hash: app/assets/forecast.csv,Passed
+Day 9 hash: app/assets/holdout_performance.csv,Passed
+Day 9 hash: app/assets/holdout_horizon.csv,Passed
+Day 9 hash: app/assets/metadata.json,Passed
+Verified cloud record exists,Passed
+Manual live verification recorded,Passed
+Publication permission confirmed by user,Passed
+Cloud deployment files match tested files,Passed
+Valid HTTPS Streamlit URL,Passed
+Recorded URL matches Day 9 summary,Passed
+Six Day 9 pages passed,Passed
+Seven Day 9 interactions passed,Passed
+July validation: expected observation count and IDs,Passed
+July validation: chronological window,Passed
+Independent holdout: expected observation count and IDs,Passed
+Independent holdout: chronological window,Passed
+Validation and holdout IDs disjoint,Passed
+Locked champion prediction matches intended method,Passed
+Reproduced July champion RMSLE,Passed
+Reproduced July day7_tuned RMSLE,Passed
+Saved holdout method present: day5_baseline,Passed
+Reproduced holdout day5_baseline MAE,Passed
+Reproduced holdout day5_baseline RMSE,Passed
+Reproduced holdout day5_baseline RMSLE,Passed
+Reproduced holdout day5_baseline WAPE,Passed
+Reproduced holdout day5_baseline bias_percentage,Passed
+Saved holdout method present: day7_tuned,Passed
+Reproduced holdout day7_tuned MAE,Passed
+Reproduced holdout day7_tuned RMSE,Passed
+Reproduced holdout day7_tuned RMSLE,Passed
+Reproduced holdout day7_tuned WAPE,Passed
+Reproduced holdout day7_tuned bias_percentage,Passed
+Saved holdout method present: champion,Passed
+Reproduced holdout champion MAE,Passed
+Reproduced holdout champion RMSE,Passed
+Reproduced holdout champion RMSLE,Passed
+Reproduced holdout champion WAPE,Passed
+Reproduced holdout champion bias_percentage,Passed
+Champion MAE agrees with deployment,Passed
+Champion RMSE agrees with deployment,Passed
+Champion RMSLE agrees with deployment,Passed
+Champion WAPE agrees with deployment,Passed
+Champion bias_percentage agrees with deployment,Passed
+Final forecast dates correct,Passed
+Final forecast complete store-family-date keys,Passed
+Final forecast dimensions,Passed
+Valid future forecasts,Passed
+No known future labels,Passed
+Future forecast is locked champion,Passed
+Holdout and future IDs disjoint,Passed
+"Submission columns, count and sample ID order",Passed
+Submission matches final forecasts,Passed
+Dashboard displays exact final forecast quantities,Passed
+Total forecast equals Day 8 and Day 9,Passed
+date total reconciles,Passed
+store_nbr total reconciles,Passed
+family total reconciles,Passed
+Business insight dimensions,Passed
+Git repository inspectable,Passed
+"No tracked raw data, local models, virtual environment, or common secret files",Passed
+Documentation generated: README.md,Passed
+Documentation generated: CHANGELOG.md,Passed
+Documentation generated: docs/executive_summary.md,Passed
+Documentation generated: docs/model_card.md,Passed
+Documentation generated: docs/reproducibility_guide.md,Passed
+Documentation generated: docs/portfolio_summary.md,Passed
+Documentation generated: docs/interview_questions.md,Passed
+Documentation generated: docs/release_notes_v1.0.0.md,Passed
+README includes actual champion and holdout RMSLE,Passed
+README does not contain deployment placeholders,Passed
+README includes recorded verified URL,Passed
+Final chart exists: 77_validation_vs_holdout_rmsle.png,Passed
+Final chart exists: 78_final_forecast_family_mix.png,Passed
+Day 10 report exists: 159_project_notebook_audit.csv,Passed
+Day 10 report exists: 160_artifact_integrity_audit.csv,Passed
+Day 10 report exists: 161_final_model_performance.csv,Passed
+Day 10 report exists: 162_final_business_kpis.csv,Passed
+Day 10 report exists: 163_final_store_rankings.csv,Passed
+Day 10 report exists: 164_final_family_rankings.csv,Passed
+Day 10 report exists: 165_day_stage_audit.csv,Passed
+Day 10 report exists: 166_final_deployment_audit.csv,Passed
+Day 10 report exists: 167_documentation_manifest.csv,Passed
+Day 10 report exists: 168_final_daily_forecast.csv,Passed
+Documents unchanged after audit,Passed
+Checked deployment artifacts remain unchanged,Passed
+All ten notebook entries present,Passed
+Business and forecast quantities reconcile,Passed

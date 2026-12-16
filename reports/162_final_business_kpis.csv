@@ -1,0 +1,12 @@
+metric,value
+total_forecast_sales_quantity,12177472.18295028
+forecast_rows,28512
+forecast_days,16
+stores,54
+families,33
+highest_forecast_day,2017-08-20
+highest_forecast_store,44
+highest_forecast_family,GROCERY I
+highest_day_quantity,948567.4249409405
+highest_store_quantity,646505.5241238602
+highest_family_quantity,3602736.5972788427

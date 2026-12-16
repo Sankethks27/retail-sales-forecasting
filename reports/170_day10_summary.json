@@ -1,0 +1,63 @@
+{
+    "project": "Retail Sales Forecasting",
+    "project_version": "1.0.0",
+    "day": 10,
+    "status": "Completed",
+    "generated_at": "2026-12-16T12:59:08.487624+00:00",
+    "author": "Sanketh",
+    "champion_model_name": "lightgbm",
+    "champion_variant": "day7_tuned",
+    "model_selection": {
+        "selection_metric": "RMSLE",
+        "holdout_used_for_selection": false
+    },
+    "evaluation": {
+        "validation_RMSLE": 0.3933207640317839,
+        "holdout_metrics": {
+            "MAE": 67.73993633771939,
+            "RMSE": 231.64999952886387,
+            "RMSLE": 0.40667046458066575,
+            "WAPE": 14.500900930267948,
+            "bias_percentage": 3.88704644444393
+        },
+        "holdout_rows": 28512,
+        "improvement_vs_baseline_pct": 23.433028839363715
+    },
+    "forecast": {
+        "forecast_rows": 28512,
+        "horizon_days": 16,
+        "stores": 54,
+        "families": 33,
+        "series": 1782,
+        "predictors": 46,
+        "forecast_start": "2017-08-16",
+        "forecast_end": "2017-08-31",
+        "total_forecast_quantity": 12177472.18295028,
+        "highest_forecast_date": "2017-08-20",
+        "highest_forecast_store": 44,
+        "highest_forecast_family": "GROCERY I",
+        "future_actuals_available": false
+    },
+    "deployment": {
+        "cloud_deployed": true,
+        "application_url": "https://sanketh-retail-sales-forecasting.streamlit.app/",
+        "verification": "Day 9 user-confirmed manual verification",
+        "current_uptime_independently_verified": false,
+        "pages": 6
+    },
+    "validation": {
+        "total_checks": 170,
+        "passed_checks": 170,
+        "failed_checks": 0
+    },
+    "artifacts": {
+        "day10_reports": 12,
+        "day10_charts": 2,
+        "documentation_files": 8
+    },
+    "release": {
+        "version": "1.0.0",
+        "notes_prepared": true,
+        "publication": "Manual GitHub release pending"
+    }
+}
