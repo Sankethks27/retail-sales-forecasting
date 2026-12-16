@@ -1,0 +1,9 @@
+file,size_mb
+reports/81_day4_summary.json,0.005
+reports/97_day5_summary.json,0.002
+reports/112_day6_summary.json,0.008
+reports/101_day6_preprocessing.json,0.006
+data/processed/development_features.parquet,121.603
+data/processed/validation_features.parquet,2.14
+data/forecast/day6_validation_predictions.parquet,0.972
+models/day6_lightgbm.joblib,0.654

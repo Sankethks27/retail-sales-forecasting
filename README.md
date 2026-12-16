@@ -445,6 +445,48 @@ winning forecasting benchmark.
 - [Feature Importance](reports/109_ml_feature_importance.csv)
 - [Day 6 Summary](reports/112_day6_summary.json)
 
+## Day 7 – Hyperparameter Tuning and Model Evaluation
+
+### Status: Completed
+
+Conducted chronological hyperparameter tuning for the
+strongest machine learning model identified during Day 6.
+
+### Tuning Configuration
+
+| Component | Value |
+|---|---:|
+| Cross-validation folds | 3 |
+| Candidate configurations | 3 |
+| Tuning experiments | 9 |
+| Forecast horizon | 16 days |
+| Original predictors | 46 |
+
+### Model Selection
+
+The hyperparameter configuration is selected using mean
+rolling-origin cross-validation RMSLE.
+
+The selected model is compared with the Day 5 baseline
+and Day 6 untuned machine learning model.
+
+### Visualizations
+
+![Cross-Validation RMSLE](images/57_tuning_cv_rmsle_comparison.png)
+
+![Fold Performance](images/58_tuning_fold_performance.png)
+
+![Validation Comparison](images/59_tuned_validation_comparison.png)
+
+### Documentation
+
+- [Hyperparameter Tuning Documentation](docs/hyperparameter_tuning.md)
+- [Cross-Validation Results](reports/117_cv_candidate_summary.csv)
+- [Selected Hyperparameters](reports/118_selected_hyperparameters.json)
+- [Model Comparison](reports/119_validation_model_comparison.csv)
+- [Model Selection Decision](reports/126_model_selection_decision.json)
+- [Day 7 Summary](reports/128_day7_summary.json)
+
 ## Technologies
 
 Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn,

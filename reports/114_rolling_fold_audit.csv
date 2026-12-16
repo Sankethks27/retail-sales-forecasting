@@ -1,0 +1,4 @@
+fold,train_start,train_end,validation_start,validation_end,training_rows,validation_rows,training_features
+Fold 1,2016-05-28,2017-05-27,2017-05-28,2017-06-12,648648,28512,46
+Fold 2,2016-06-13,2017-06-12,2017-06-13,2017-06-28,648648,28512,46
+Fold 3,2016-06-29,2017-06-28,2017-06-29,2017-07-14,648648,28512,46

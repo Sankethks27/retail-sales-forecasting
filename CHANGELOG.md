@@ -166,6 +166,30 @@ All notable project changes will be documented in this file.
 - Model artifact validation.
 - Predictor schema consistency.
 
+## Day 7 – Hyperparameter Tuning and Model Evaluation
+
+### Added
+
+- Automatic selection of the Day 6 machine learning candidate.
+- Three chronological rolling-origin validation folds.
+- Three model-specific hyperparameter configurations.
+- Nine controlled hyperparameter tuning experiments.
+- Fold-specific categorical preprocessing.
+- Cross-validation score and runtime comparison.
+- Selected configuration refitting.
+- Baseline, untuned and tuned model comparison.
+- Forecast horizon, store and product family evaluation.
+- Model selection decision for Day 8.
+- Sixteen reports and six visualization outputs.
+- Three local forecasting and model artifacts.
+
+### Improved
+
+- Chronological model selection.
+- Hyperparameter reproducibility.
+- Independent forecasting evaluation.
+- Preservation of the strongest existing model.
+
 ### Next
 
-Day 7 – Hyperparameter Tuning and Model Evaluation.
+Day 8 – Final Forecasting Model and Business Insights.

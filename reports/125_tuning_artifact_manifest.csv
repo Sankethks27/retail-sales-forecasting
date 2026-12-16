@@ -1,0 +1,4 @@
+artifact_type,file,size_mb
+Selected CV model,models/day7_tuned_model.joblib,1.312
+Cross-validation predictions,data/forecast/day7_cv_predictions.parquet,3.096
+Validation comparison,data/forecast/day7_validation_predictions.parquet,0.72

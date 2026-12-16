@@ -1,0 +1,163 @@
+check,status
+Required file exists: 81_day4_summary.json,Passed
+Required file exists: 97_day5_summary.json,Passed
+Required file exists: 112_day6_summary.json,Passed
+Required file exists: 101_day6_preprocessing.json,Passed
+Required file exists: development_features.parquet,Passed
+Required file exists: validation_features.parquet,Passed
+Required file exists: day6_validation_predictions.parquet,Passed
+Day 4: completed,Passed
+Day 4: validation passed,Passed
+Day 5: completed,Passed
+Day 5: validation passed,Passed
+Day 6: completed,Passed
+Day 6: validation passed,Passed
+Expected original model artifact exists,Passed
+Feature schema unchanged,Passed
+Categorical and numeric schema complete,Passed
+Preprocessing schema matches,Passed
+Day 6 holdout remains untouched,Passed
+Day 5 baseline name consistent,Passed
+Day 5 baseline score consistent,Passed
+Day 6 training window matches,Passed
+Previous forecast horizon consistent,Passed
+Three chronological folds constructed,Passed
+Fold 1: no temporal overlap,Passed
+Fold 1: correct forecast horizon,Passed
+Fold 1: correct training window,Passed
+Fold 1: within development period,Passed
+Fold 2: no temporal overlap,Passed
+Fold 2: correct forecast horizon,Passed
+Fold 2: correct training window,Passed
+Fold 2: within development period,Passed
+Fold 3: no temporal overlap,Passed
+Fold 3: correct forecast horizon,Passed
+Fold 3: correct training window,Passed
+Fold 3: within development period,Passed
+CV forecast windows are nonoverlapping,Passed
+Tuning history contains development data only,Passed
+Tuning history reaches earliest training date,Passed
+Tuning history ends July 14,Passed
+Validation row count correct,Passed
+Validation date range correct,Passed
+Validation partition correct,Passed
+Original validation follows development,Passed
+Metadata excluded from predictors,Passed
+Development and validation IDs disjoint,Passed
+development: metadata present,Passed
+development: unique record identifiers,Passed
+development: unique series-date keys,Passed
+development: target values valid,Passed
+development: complete observed daily coverage,Passed
+development: historical cutoff preserved,Passed
+validation: metadata present,Passed
+validation: unique record identifiers,Passed
+validation: unique series-date keys,Passed
+validation: target values valid,Passed
+validation: complete observed daily coverage,Passed
+validation: historical cutoff preserved,Passed
+Original validation history is forecast-safe,Passed
+Original validation contains all 16 days,Passed
+RMSLE independently validated,Passed
+Inverse target transformation correct,Passed
+Negative log predictions safely clipped,Passed
+WAPE undefined for all-zero targets,Passed
+Day 6 model supported for tuning,Passed
+Three distinct hyperparameter configurations,Passed
+Fold 1: expected training observations,Passed
+Fold 1: expected validation observations,Passed
+Fold 1: correct training dates,Passed
+Fold 1: correct forecast dates,Passed
+Fold 1: no overlapping observations,Passed
+Fold 1: forecast-safe history cutoff,Passed
+Fold 1: valid category cardinality,Passed
+Fold 1: known categorical levels,Passed
+Fold 1: no infinite numeric features,Passed
+Fold 1: original forecast valid,Passed
+Fold 1: regularized forecast valid,Passed
+Fold 1: expanded_capacity forecast valid,Passed
+Fold 2: expected training observations,Passed
+Fold 2: expected validation observations,Passed
+Fold 2: correct training dates,Passed
+Fold 2: correct forecast dates,Passed
+Fold 2: no overlapping observations,Passed
+Fold 2: forecast-safe history cutoff,Passed
+Fold 2: valid category cardinality,Passed
+Fold 2: known categorical levels,Passed
+Fold 2: no infinite numeric features,Passed
+Fold 2: original forecast valid,Passed
+Fold 2: regularized forecast valid,Passed
+Fold 2: expanded_capacity forecast valid,Passed
+Fold 3: expected training observations,Passed
+Fold 3: expected validation observations,Passed
+Fold 3: correct training dates,Passed
+Fold 3: correct forecast dates,Passed
+Fold 3: no overlapping observations,Passed
+Fold 3: forecast-safe history cutoff,Passed
+Fold 3: valid category cardinality,Passed
+Fold 3: known categorical levels,Passed
+Fold 3: no infinite numeric features,Passed
+Fold 3: original forecast valid,Passed
+Fold 3: regularized forecast valid,Passed
+Fold 3: expanded_capacity forecast valid,Passed
+All nine tuning experiments completed,Passed
+Complete cross-validation prediction count,Passed
+Unique CV candidate-fold-id observations,Passed
+Every candidate evaluated on three folds,Passed
+Cross-validation RMSLE values finite,Passed
+Original Day 6 training row count reproduced,Passed
+Original Day 6 training date range reproduced,Passed
+Final training features correct,Passed
+Final validation features correct,Passed
+Final categorical mappings reproduce Day 6,Passed
+Final feature order correct,Passed
+Final categorical values known,Passed
+Selected model produces valid forecasts,Passed
+Saved selected model reproduces predictions,Passed
+Saved selected model schema preserved,Passed
+Day 6 prediction count correct,Passed
+Previous IDs correctly aligned,Passed
+Previous prediction dates correctly aligned,Passed
+Previous prediction alignment: store_nbr,Passed
+Previous prediction alignment: family,Passed
+Previous actual targets correctly aligned,Passed
+Day 5 baseline RMSLE reproduced,Passed
+Day 6 original RMSLE reproduced,Passed
+Original bundle feature order correct,Passed
+Original Day 6 saved model remains reproducible,Passed
+All methods evaluated on identical observations,Passed
+All model performance metrics finite,Passed
+Recommended ML model artifact exists,Passed
+Champion has minimum validation RMSLE within tie tolerance,Passed
+Complete horizon evaluation,Passed
+Complete store evaluation,Passed
+Complete family evaluation,Passed
+Saved cross-validation prediction count correct,Passed
+Saved cross-validation prediction values preserved,Passed
+Saved validation prediction count correct,Passed
+Saved validation forecast values preserved,Passed
+Saved validation IDs and targets preserved,Passed
+Artifact exists: day7_tuned_model.joblib,Passed
+Artifact exists: day7_cv_predictions.parquet,Passed
+Artifact exists: day7_validation_predictions.parquet,Passed
+Three tuning artifacts generated,Passed
+Report generated: 113_tuning_input_inventory.csv,Passed
+Report generated: 114_rolling_fold_audit.csv,Passed
+Report generated: 116_cv_fold_results.csv,Passed
+Report generated: 117_cv_candidate_summary.csv,Passed
+Report generated: 119_validation_model_comparison.csv,Passed
+Report generated: 120_validation_improvement.csv,Passed
+Report generated: 121_tuned_horizon_performance.csv,Passed
+Report generated: 122_tuned_store_performance.csv,Passed
+Report generated: 123_tuned_family_performance.csv,Passed
+Report generated: 124_final_refit_runtime.csv,Passed
+Report generated: 125_tuning_artifact_manifest.csv,Passed
+JSON report generated: 115_tuning_search_space.json,Passed
+JSON report generated: 118_selected_hyperparameters.json,Passed
+JSON report generated: 126_model_selection_decision.json,Passed
+Chart generated: 57_tuning_cv_rmsle_comparison.png,Passed
+Chart generated: 58_tuning_fold_performance.png,Passed
+Chart generated: 59_tuned_validation_comparison.png,Passed
+Chart generated: 60_tuned_horizon_performance.png,Passed
+Chart generated: 61_tuned_actual_vs_predicted.png,Passed
+Chart generated: 62_tuning_training_runtime.png,Passed

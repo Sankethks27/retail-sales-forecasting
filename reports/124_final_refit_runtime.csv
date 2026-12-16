@@ -1,0 +1,2 @@
+model,candidate,training_rows,training_seconds,prediction_seconds,model_size_mb
+lightgbm,expanded_capacity,648648,34.91201179998461,0.5361703000380658,1.312
