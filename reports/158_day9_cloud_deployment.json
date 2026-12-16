@@ -1,0 +1,16 @@
+{
+    "cloud_deployed": true,
+    "application_url": "https://sanketh-retail-sales-forecasting.streamlit.app/",
+    "verified_at": "2026-12-16T12:43:23.318342+00:00",
+    "manual_cloud_verification": true,
+    "pages_verified": 6,
+    "publication_permission_confirmed_by_user": true,
+    "file_sha256": {
+        "app/app.py": "0d65c2a47c4cf0f2f509ccf23720ae24c7cf33de253ac20e304ee5cecd0813ae",
+        "app/requirements.txt": "f1d8ed80f9eb7b1e8abe6c8ec614040cf29af128301f89fa4c8c518e8a11349b",
+        "app/assets/forecast.csv": "ab8a9bef0b354fa2c3d6243253ca7076462ea706c653842558495d948d5358eb",
+        "app/assets/holdout_performance.csv": "18738bfe7174aaa539c889bb3095cfa962813a7351424b34df1403101a2d22b4",
+        "app/assets/holdout_horizon.csv": "f1c5d3c800450a6939e0a8bc55decbea7cf8ce9f8cb00b48389f5043462eeb5d",
+        "app/assets/metadata.json": "87741bc777dbdd73aa3d59d784c2312027dbcaa007fbc19b3541b9fbb6d6aa19"
+    }
+}

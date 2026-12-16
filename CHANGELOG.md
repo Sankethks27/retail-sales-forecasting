@@ -206,3 +206,17 @@ All notable project changes will be documented in this file.
 ### Completed
 
 Day 8 – Final Forecasting Model and Business Insights.
+
+## Day 9 – Streamlit Application and Cloud Deployment
+
+### Added
+
+- Six-page interactive Streamlit dashboard.
+- Sales forecast exploration with interactive filters.
+- Store-level and product-family insights.
+- Model performance visualization.
+- Downloadable forecast reports.
+- Automated application page and interaction tests.
+- Lightweight deployment assets.
+- Application deployment documentation.
+- Cloud deployment verification script.

@@ -528,6 +528,40 @@ forecasting insights are documented in:
 
 Day 8 – Completed.
 
+## Day 9 – Streamlit Application and Deployment
+
+An interactive retail sales forecasting dashboard was
+developed using Streamlit.
+
+### Application Features
+
+- Executive sales forecasting overview
+- Interactive store and product-family filters
+- Forecast date selection
+- Store-level forecasting insights
+- Product-family forecasting insights
+- Independent holdout model performance
+- Downloadable CSV forecasting reports
+
+### Application Configuration
+
+| Parameter | Value |
+|---|---:|
+| Application pages | 6 |
+| Stores | 54 |
+| Product families | 33 |
+| Forecasting series | 1,782 |
+| Forecast days | 16 |
+| Forecast records | 28,512 |
+| Deployment framework | Streamlit |
+| Forecast type | Fixed-origin point forecast |
+
+### Deployment Documentation
+
+- `docs/deployment_guide.md`
+- `reports/157_day9_summary.json`
+- `reports/158_day9_cloud_deployment.json`
+
 ## Technologies
 
 Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn,
