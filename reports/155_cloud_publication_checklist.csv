@@ -1,0 +1,10 @@
+check,status
+Review competition terms and permission to publish derived outputs,Pending manual verification
+Start local Streamlit app and visually verify all six pages,Pending manual verification
+Local filtered and aggregate CSV downloads work,Pending manual verification
+"Review staged files; no raw data, models or secrets",Pending manual verification
+"Verify repository, branch, app entrypoint and cloud runtime",Pending manual verification
+Deploy and verify all six live pages,Pending manual verification
+Test live forecast filters and CSV downloads,Pending manual verification
+Record actual URL and manual cloud verification,Pending manual verification
+Save successful cloud dashboard screenshot,Pending manual verification

@@ -1,0 +1,31 @@
+{
+    "project": "Retail Sales Forecasting",
+    "version": "1.0.0",
+    "champion_model_name": "lightgbm",
+    "champion_variant": "day7_tuned",
+    "selected_ml_model": "lightgbm",
+    "baseline_model": "weekday_mean_4w",
+    "holdout_metrics": {
+        "observations": 28512,
+        "MAE": 67.73993633771939,
+        "RMSE": 231.64999952886387,
+        "RMSLE": 0.40667046458066575,
+        "WAPE": 14.500900930267948,
+        "bias_percentage": 3.88704644444393
+    },
+    "validation_RMSLE": 0.3933207640317839,
+    "training_start": "2016-08-16",
+    "training_end": "2017-08-15",
+    "forecast_start": "2017-08-16",
+    "forecast_end": "2017-08-31",
+    "forecast_rows": 28512,
+    "stores": 54,
+    "families": 33,
+    "series": 1782,
+    "forecast_horizon_days": 16,
+    "target_unit": "sales quantity",
+    "predictors": 46,
+    "forecast_type": "fixed-origin point forecast",
+    "future_actuals_available": false,
+    "source": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting"
+}

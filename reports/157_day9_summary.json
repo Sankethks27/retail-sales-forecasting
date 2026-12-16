@@ -1,0 +1,62 @@
+{
+    "project": "Retail Sales Forecasting",
+    "day": 9,
+    "stage": "Streamlit Application and Cloud Deployment",
+    "status": "Local validation passed; cloud deployment pending",
+    "generated_at": "2026-12-16T12:25:27.317052+00:00",
+    "champion_model_name": "lightgbm",
+    "champion_variant": "day7_tuned",
+    "holdout_metrics": {
+        "observations": 28512,
+        "MAE": 67.73993633771939,
+        "RMSE": 231.64999952886387,
+        "RMSLE": 0.40667046458066575,
+        "WAPE": 14.500900930267948,
+        "bias_percentage": 3.88704644444393
+    },
+    "forecast_rows": 28512,
+    "total_forecast_quantity": 12177472.18295028,
+    "application": {
+        "pages": [
+            "Overview",
+            "Forecast Explorer",
+            "Store Insights",
+            "Product Family Insights",
+            "Model Performance",
+            "About & Downloads"
+        ],
+        "pages_count": 6,
+        "entrypoint": "app/app.py",
+        "runtime_requirements": "app/requirements.txt",
+        "type": "precomputed fixed-origin forecast dashboard",
+        "app_assets": [
+            "app/assets/forecast.csv",
+            "app/assets/holdout_performance.csv",
+            "app/assets/holdout_horizon.csv",
+            "app/assets/metadata.json"
+        ]
+    },
+    "validation": {
+        "total_checks": 88,
+        "passed_checks": 88,
+        "failed_checks": 0,
+        "pages_passed": 6,
+        "interaction_checks_passed": 7
+    },
+    "deployment": {
+        "local_automated_verified": true,
+        "cloud_deployed": false,
+        "application_url": null,
+        "manual_cloud_verification": false,
+        "file_sha256": {
+            "app/app.py": "0d65c2a47c4cf0f2f509ccf23720ae24c7cf33de253ac20e304ee5cecd0813ae",
+            "app/requirements.txt": "f1d8ed80f9eb7b1e8abe6c8ec614040cf29af128301f89fa4c8c518e8a11349b",
+            "app/assets/forecast.csv": "ab8a9bef0b354fa2c3d6243253ca7076462ea706c653842558495d948d5358eb",
+            "app/assets/holdout_performance.csv": "18738bfe7174aaa539c889bb3095cfa962813a7351424b34df1403101a2d22b4",
+            "app/assets/holdout_horizon.csv": "f1c5d3c800450a6939e0a8bc55decbea7cf8ce9f8cb00b48389f5043462eeb5d",
+            "app/assets/metadata.json": "87741bc777dbdd73aa3d59d784c2312027dbcaa007fbc19b3541b9fbb6d6aa19"
+        }
+    },
+    "reports_generated": 13,
+    "next_stage": "Day 10 \u2013 Project Completion and Portfolio Documentation"
+}

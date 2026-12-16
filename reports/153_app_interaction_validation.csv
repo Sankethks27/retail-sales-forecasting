@@ -1,0 +1,8 @@
+test,status
+Overview totals equal Day 8,Passed
+Explorer filters to one actual forecast record,Passed
+Explorer quantity matches source,Passed
+Invalid date order gives clear warning,Passed
+Store selector quantity matches source,Passed
+Family selector quantity matches source,Passed
+Holdout RMSLE matches source,Passed

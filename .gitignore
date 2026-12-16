@@ -101,3 +101,10 @@ coverage.xml
 *.tar
 *.gz
 *.7z
+
+!app/
+!app/assets/
+!app/assets/forecast.csv
+!app/assets/holdout_performance.csv
+!app/assets/holdout_horizon.csv
+!app/assets/metadata.jsons

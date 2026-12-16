@@ -1,0 +1,13 @@
+file,size_bytes
+reports/126_model_selection_decision.json,939
+reports/132_holdout_model_performance.csv,436
+reports/133_holdout_horizon_performance.csv,5499
+reports/136_future_daily_forecast.csv,1498
+reports/137_future_store_forecast.csv,4333
+reports/138_future_family_forecast.csv,2839
+reports/140_final_artifact_manifest.csv,2448
+reports/141_final_deployment_metadata.json,4534
+reports/143_final_validation_report.csv,6089
+reports/144_day8_summary.json,3443
+data/forecast/final_forecast.parquet,815913
+data/forecast/submission.csv,769899

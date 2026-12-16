@@ -1,0 +1,89 @@
+check,status
+Source exists: reports/126_model_selection_decision.json,Passed
+Source exists: reports/132_holdout_model_performance.csv,Passed
+Source exists: reports/133_holdout_horizon_performance.csv,Passed
+Source exists: reports/136_future_daily_forecast.csv,Passed
+Source exists: reports/137_future_store_forecast.csv,Passed
+Source exists: reports/138_future_family_forecast.csv,Passed
+Source exists: reports/140_final_artifact_manifest.csv,Passed
+Source exists: reports/141_final_deployment_metadata.json,Passed
+Source exists: reports/143_final_validation_report.csv,Passed
+Source exists: reports/144_day8_summary.json,Passed
+Day 8 completed,Passed
+Day 8 validation passed,Passed
+Day 8 validation report agrees,Passed
+Champion locked before holdout,Passed
+Champion metadata consistent,Passed
+Day 8 design matches expected forecast,Passed
+Forecast path matches metadata,Passed
+Submission path matches metadata,Passed
+Local source exists: data/forecast/final_forecast.parquet,Passed
+Local source exists: data/forecast/submission.csv,Passed
+Day 8 manifest verified: final_forecast.parquet,Passed
+Day 8 manifest verified: submission.csv,Passed
+Day 8 manifest verified: 132_holdout_model_performance.csv,Passed
+Day 8 manifest verified: 133_holdout_horizon_performance.csv,Passed
+Day 8 manifest verified: 136_future_daily_forecast.csv,Passed
+Day 8 manifest verified: 137_future_store_forecast.csv,Passed
+Day 8 manifest verified: 138_future_family_forecast.csv,Passed
+Forecast source schema,Passed
+Forecast row count and unique IDs,Passed
+Unique store-family-date keys,Passed
+Correct forecast period,Passed
+All requested stores and families,Passed
+Finite nonnegative forecasts,Passed
+Forecast uses locked champion,Passed
+Kaggle submission schema,Passed
+Submission and forecasts agree,Passed
+Three holdout comparison rows,Passed
+Identical holdout sample sizes,Passed
+Valid primary holdout metric,Passed
+Champion RMSLE matches Day 8,Passed
+Champion MAE matches Day 8,Passed
+Champion RMSE matches Day 8,Passed
+Champion WAPE matches Day 8,Passed
+Champion bias_percentage matches Day 8,Passed
+Horizon data complete,Passed
+Horizon RMSLE finite,Passed
+"No raw sales, IDs or promotions in app assets",Passed
+Forecast total matches Day 8 summary,Passed
+date totals reconcile with Day 8,Passed
+store_nbr totals reconcile with Day 8,Passed
+family totals reconcile with Day 8,Passed
+Asset row count and key roundtrip,Passed
+Asset prediction roundtrip,Passed
+Metadata roundtrip,Passed
+Streamlit app written,Passed
+App requirements contain exactly the runtime packages,Passed
+Exactly six required cloud files,Passed
+No raw/model artifacts included,Passed
+App source compiles,Passed
+App starts without exceptions,Passed
+Page renders: Overview,Passed
+Page renders: Forecast Explorer,Passed
+Page renders: Store Insights,Passed
+Page renders: Product Family Insights,Passed
+Page renders: Model Performance,Passed
+Page renders: About & Downloads,Passed
+Overview totals equal Day 8,Passed
+Explorer filters to one actual forecast record,Passed
+Explorer quantity matches source,Passed
+Invalid date order gives clear warning,Passed
+Store selector quantity matches source,Passed
+Family selector quantity matches source,Passed
+Holdout RMSLE matches source,Passed
+Report created: 145_day9_input_inventory.csv,Passed
+Report created: 146_day8_artifact_integrity.csv,Passed
+Report created: 147_dashboard_asset_quality.csv,Passed
+Report created: 148_dashboard_reconciliation.csv,Passed
+Report created: 149_dashboard_asset_manifest.csv,Passed
+Report created: 150_app_source_manifest.csv,Passed
+Report created: 151_app_runtime_versions.csv,Passed
+Report created: 152_app_page_validation.csv,Passed
+Report created: 153_app_interaction_validation.csv,Passed
+Report created: 155_cloud_publication_checklist.csv,Passed
+All six application pages passed,Passed
+All app interactions passed,Passed
+App files unchanged after automated tests,Passed
+Asset total matches source after export,Passed
+Manual cloud status not falsely marked complete,Passed

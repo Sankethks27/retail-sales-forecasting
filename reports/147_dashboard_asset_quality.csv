@@ -1,0 +1,9 @@
+metric,value
+forecast_rows,28512.0
+stores,54.0
+families,33.0
+forecast_days,16.0
+duplicate_keys,0.0
+missing_predictions,0.0
+negative_predictions,0.0
+total_forecast_quantity,12177472.18295028
