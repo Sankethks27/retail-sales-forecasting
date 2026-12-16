@@ -1,0 +1,132 @@
+check,status
+Input exists: development_features.parquet,Passed
+Input exists: validation_features.parquet,Passed
+Input exists: 81_day4_summary.json,Passed
+Day 4 completed,Passed
+Day 4 validation passed,Passed
+Day 4 predictor count preserved,Passed
+Forecast horizon matches Day 4,Passed
+Forecast window follows origin,Passed
+Compatible feature schema: development_features.parquet,Passed
+Compatible feature schema: validation_features.parquet,Passed
+Correct development row count,Passed
+Correct validation row count,Passed
+Development partition correct,Passed
+Validation partition correct,Passed
+Development ends at forecast origin,Passed
+Validation begins after forecast origin,Passed
+Validation ends on expected date,Passed
+Validation contains all forecast dates,Passed
+No overlapping record identifiers,Passed
+development: required fields present,Passed
+development: unique record IDs,Passed
+development: unique series-date keys,Passed
+development: non-negative finite sales,Passed
+development: correct series count,Passed
+development: complete observed daily coverage,Passed
+development: normalized calendar dates,Passed
+validation: required fields present,Passed
+validation: unique record IDs,Passed
+validation: unique series-date keys,Passed
+validation: non-negative finite sales,Passed
+validation: correct series count,Passed
+validation: complete observed daily coverage,Passed
+validation: normalized calendar dates,Passed
+Development and validation series match,Passed
+Correct store count,Passed
+Correct family count,Passed
+Historical matrix contains all series,Passed
+Historical matrix ends at forecast origin,Passed
+No validation dates in historical matrix,Passed
+Statistical history contains 364 days,Passed
+Statistical history complete,Passed
+Latest seven historical days complete,Passed
+Recent 28 days support all weekday averages,Passed
+Seven unique forecasting methods configured,Passed
+Synthetic naive forecast correct,Passed
+Synthetic seasonal naive pattern correct,Passed
+Synthetic moving average correct,Passed
+Synthetic 28-day moving average correct,Passed
+Synthetic weekday average correct,Passed
+naive_last: correct prediction shape,Passed
+naive_last: finite predictions,Passed
+seasonal_naive_7: correct prediction shape,Passed
+seasonal_naive_7: finite predictions,Passed
+moving_average_7: correct prediction shape,Passed
+moving_average_7: finite predictions,Passed
+moving_average_28: correct prediction shape,Passed
+moving_average_28: finite predictions,Passed
+weekday_mean_4w: correct prediction shape,Passed
+weekday_mean_4w: finite predictions,Passed
+ses_alpha_020: correct prediction shape,Passed
+ses_alpha_020: finite predictions,Passed
+All Holt-Winters series processed,Passed
+Holt-Winters produced successful statistical fits,Passed
+holt_winters_additive: correct prediction shape,Passed
+holt_winters_additive: finite predictions,Passed
+Every statistical fitting status accounted for,Passed
+All seven forecasting models generated,Passed
+naive_last: prediction count,Passed
+naive_last: all predictions non-negative,Passed
+naive_last: no missing predictions,Passed
+seasonal_naive_7: prediction count,Passed
+seasonal_naive_7: all predictions non-negative,Passed
+seasonal_naive_7: no missing predictions,Passed
+moving_average_7: prediction count,Passed
+moving_average_7: all predictions non-negative,Passed
+moving_average_7: no missing predictions,Passed
+moving_average_28: prediction count,Passed
+moving_average_28: all predictions non-negative,Passed
+moving_average_28: no missing predictions,Passed
+weekday_mean_4w: prediction count,Passed
+weekday_mean_4w: all predictions non-negative,Passed
+weekday_mean_4w: no missing predictions,Passed
+ses_alpha_020: prediction count,Passed
+ses_alpha_020: all predictions non-negative,Passed
+ses_alpha_020: no missing predictions,Passed
+holt_winters_additive: prediction count,Passed
+holt_winters_additive: all predictions non-negative,Passed
+holt_winters_additive: no missing predictions,Passed
+All validation dates correctly aligned,Passed
+All validation series correctly aligned,Passed
+All validation identifiers preserved,Passed
+All horizon days represented,Passed
+Complete predictions on every forecast day,Passed
+No missing validation predictions,Passed
+Perfect forecast has zero error,Passed
+WAPE correctly undefined for zero actual total,Passed
+RMSLE agrees with scikit-learn,Passed
+All models evaluated on identical observations,Passed
+All primary evaluation metrics finite,Passed
+Selected model has minimum RMSLE,Passed
+Complete store performance report,Passed
+Complete family performance report,Passed
+Complete horizon performance report,Passed
+Sales segment evaluation accounts for original rows,Passed
+Daily aggregate report covers all forecast dates,Passed
+Aggregate actual sales preserved,Passed
+Saved prediction file has expected rows,Passed
+Saved prediction file contains all seven models,Passed
+Saved prediction values preserved,Passed
+Saved identifiers and actual sales preserved,Passed
+Saved fit diagnostics contain all series,Passed
+Report exists: 82_baseline_input_inventory.csv,Passed
+Report exists: 83_baseline_partition_audit.csv,Passed
+Report exists: 84_baseline_model_configuration.csv,Passed
+Report exists: 85_historical_calendar_audit.csv,Passed
+Report exists: 86_statistical_fit_diagnostics.csv,Passed
+Report exists: 87_baseline_model_comparison.csv,Passed
+Report exists: 88_aggregate_forecast_performance.csv,Passed
+Report exists: 89_forecast_horizon_performance.csv,Passed
+Report exists: 90_store_forecast_performance.csv,Passed
+Report exists: 91_family_forecast_performance.csv,Passed
+Report exists: 92_sales_segment_performance.csv,Passed
+Report exists: 93_daily_forecast_totals.csv,Passed
+Report exists: 94_baseline_improvement.csv,Passed
+Report exists: 95_forecast_artifact_manifest.csv,Passed
+Chart exists: 45_baseline_rmsle_comparison.png,Passed
+Chart exists: 46_baseline_wape_comparison.png,Passed
+Chart exists: 47_baseline_actual_vs_predicted.png,Passed
+Chart exists: 48_forecast_horizon_performance.png,Passed
+Chart exists: 49_family_forecasting_errors.png,Passed
+Chart exists: 50_store_forecasting_errors.png,Passed

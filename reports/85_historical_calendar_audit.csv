@@ -1,0 +1,2 @@
+calendar_days,observed_days,missing_calendar_days,missing_dates,statistical_history_days,imputation,forecast_origin
+1656,1652,4,"2013-12-25, 2014-12-25, 2015-12-25, 2016-12-25",364,Forward fill for statistical models only,2017-07-14

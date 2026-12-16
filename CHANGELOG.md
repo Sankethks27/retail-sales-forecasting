@@ -116,6 +116,31 @@ All notable project changes will be documented in this file.
 - Memory-efficient processing through store-level batches.
 - Reproducible forecasting feature schema.
 
+## Day 5 – Baseline and Statistical Forecasting
+
+### Added
+
+- Five simple forecasting benchmarks.
+- Simple exponential smoothing forecasting.
+- Holt-Winters additive statistical forecasting.
+- Fixed-origin 16-day validation forecasts.
+- RMSLE, MAE, RMSE, WAPE and bias evaluation.
+- Forecasting model ranking.
+- Store and product-family error analysis.
+- Forecast horizon performance evaluation.
+- Zero-sales and positive-sales performance analysis.
+- Statistical model fit diagnostics.
+- Six forecasting visualizations.
+- Sixteen forecasting reports.
+- Two local forecasting artifacts.
+
+### Improved
+
+- Chronological forecasting evaluation.
+- Transparent handling of statistical model failures.
+- Forecasting benchmark reproducibility.
+- Prevention of negative sales predictions.
+
 ### Next
 
-- Day 5 – Baseline and Statistical Forecasting.
+Day 6 – Machine Learning Model Development.

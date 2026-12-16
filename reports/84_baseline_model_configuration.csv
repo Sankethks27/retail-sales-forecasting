@@ -1,0 +1,8 @@
+model,category,configuration
+naive_last,Simple,Last observed sales value
+seasonal_naive_7,Simple,Repeat last 7 observed calendar days
+moving_average_7,Simple,Mean of last 7 calendar days
+moving_average_28,Simple,Mean of last 28 calendar days
+weekday_mean_4w,Simple,Mean of matching weekdays in last 28 days
+ses_alpha_020,Statistical,SES alpha=0.20; recent 364 days; initial level is first observation
+holt_winters_additive,Statistical,"Additive trend and weekly seasonality; alpha=0.20, beta=0.05, gamma=0.10; seasonal naive fallback on failed fit"

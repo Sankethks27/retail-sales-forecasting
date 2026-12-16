@@ -1,0 +1,4 @@
+file,size_mb,exists
+data/processed/development_features.parquet,121.603,True
+data/processed/validation_features.parquet,2.14,True
+reports/81_day4_summary.json,0.005,True

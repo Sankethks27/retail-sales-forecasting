@@ -1,0 +1,3 @@
+partition,rows,start_date,end_date,unique_series
+development,2943864,2013-01-01,2017-07-14,1782
+validation,28512,2017-07-15,2017-07-30,1782

@@ -77,12 +77,12 @@ Dataset use is subject to the original competition rules.
 | Day 2 | Data cleaning and preprocessing | Completed |
 | Day 3 | Exploratory data analysis | Completed |
 | Day 4 | Time series feature engineering | Completed |
-| Day 5 | Statistical forecasting | Upcoming |
-| Day 6 | Machine learning forecasting | Upcoming |
-| Day 7 | Hyperparameter optimization | Upcoming |
-| Day 8 | Final evaluation and forecasting | Upcoming |
-| Day 9 | Application development and deployment | Upcoming |
-| Day 10 | Final documentation and completion | Upcoming |
+| Day 5 | Statistical forecasting | Completed |
+| Day 6 | Machine learning forecasting | Completed |
+| Day 7 | Hyperparameter optimization | Completed |
+| Day 8 | Final evaluation and forecasting | Completed |
+| Day 9 | Application development and deployment | Completed |
+| Day 10 | Final documentation and completion | Completed |
 
 ## Day 1 – Data Understanding
 
@@ -354,6 +354,53 @@ remain chronologically separated.
 - [Leakage Tests](reports/78_feature_leakage_tests.csv)
 - [Validation Report](reports/80_feature_validation_report.csv)
 - [Day 4 Summary](reports/81_day4_summary.json)
+
+## Day 5 – Baseline and Statistical Forecasting
+
+### Status: Completed
+
+Developed and evaluated seven forecasting benchmarks
+using a fixed 16-day chronological validation window.
+
+### Forecasting Models
+
+| Model | Category |
+|---|---|
+| Naive | Simple |
+| Seasonal Naive | Simple |
+| 7-Day Moving Average | Simple |
+| 28-Day Moving Average | Simple |
+| Weekday Historical Average | Simple |
+| Simple Exponential Smoothing | Statistical |
+| Holt-Winters | Statistical |
+
+### Evaluation
+
+All forecasting methods are evaluated across
+28,512 validation observations.
+
+The primary model selection metric is RMSLE.
+
+Additional metrics include MAE, RMSE, WAPE and
+forecast bias.
+
+### Results
+
+Actual model performance and the selected baseline
+are documented in the generated forecasting reports.
+
+![RMSLE Comparison](images/45_baseline_rmsle_comparison.png)
+
+![Actual vs Predicted Sales](images/47_baseline_actual_vs_predicted.png)
+
+![Forecast Horizon Performance](images/48_forecast_horizon_performance.png)
+
+### Documentation
+
+- [Baseline Forecasting Documentation](docs/baseline_forecasting.md)
+- [Model Comparison](reports/87_baseline_model_comparison.csv)
+- [Forecasting Validation](reports/96_baseline_validation_report.csv)
+- [Day 5 Summary](reports/97_day5_summary.json)
 
 ## Technologies
 

@@ -1,0 +1,78 @@
+{
+    "project": "Retail Sales Forecasting",
+    "day": 5,
+    "stage": "Baseline and Statistical Forecasting",
+    "status": "Completed",
+    "generated_at": "2026-12-16T08:02:34.375936+00:00",
+    "forecast_configuration": {
+        "forecast_origin": "2017-07-14",
+        "validation_start": "2017-07-15",
+        "validation_end": "2017-07-30",
+        "forecast_horizon_days": 16,
+        "stores": 54,
+        "product_families": 33,
+        "time_series": 1782
+    },
+    "data": {
+        "development_rows": 2943864,
+        "validation_rows": 28512,
+        "holdout_evaluated": false,
+        "future_evaluated": false,
+        "day4_predictors_available": 46
+    },
+    "forecasting_models": {
+        "total_models": 7,
+        "models": [
+            "naive_last",
+            "seasonal_naive_7",
+            "moving_average_7",
+            "moving_average_28",
+            "weekday_mean_4w",
+            "ses_alpha_020",
+            "holt_winters_additive"
+        ],
+        "selection_metric": "RMSLE",
+        "best_baseline": "weekday_mean_4w",
+        "best_baseline_metrics": {
+            "MAE": 65.1357242254656,
+            "RMSE": 228.67567213025342,
+            "RMSLE": 0.4426829234092229,
+            "WAPE": 13.520282501322592,
+            "bias_percentage": 2.595131944375398,
+            "mean_error": 12.502386591478151
+        },
+        "reference_model": "seasonal_naive_7",
+        "reference_RMSLE": 0.5211689523141964,
+        "RMSLE_improvement_percentage": 15.059613308978681
+    },
+    "statistical_fitting": {
+        "history_days": 364,
+        "seasonal_period": 7,
+        "holt_winters_series": 1782,
+        "holt_winters_fallback_count": 0
+    },
+    "validation": {
+        "total_checks": 131,
+        "passed_checks": 131,
+        "failed_checks": 0
+    },
+    "artifacts": {
+        "forecast_files": [
+            {
+                "file": "data/forecast/day5_validation_predictions.parquet",
+                "rows": 28512,
+                "columns": 14,
+                "size_mb": 0.598
+            },
+            {
+                "file": "data/forecast/day5_holt_winters_fit_diagnostics.parquet",
+                "rows": 1782,
+                "columns": 6,
+                "size_mb": 0.004
+            }
+        ],
+        "reports_generated": 16,
+        "charts_generated": 6
+    },
+    "next_stage": "Day 6 \u2013 Machine Learning Model Development"
+}

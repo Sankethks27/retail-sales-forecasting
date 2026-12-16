@@ -1,0 +1,3 @@
+file,rows,columns,size_mb
+data/forecast/day5_validation_predictions.parquet,28512,14,0.598
+data/forecast/day5_holt_winters_fit_diagnostics.parquet,1782,6,0.004
