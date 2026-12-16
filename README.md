@@ -402,6 +402,49 @@ are documented in the generated forecasting reports.
 - [Forecasting Validation](reports/96_baseline_validation_report.csv)
 - [Day 5 Summary](reports/97_day5_summary.json)
 
+## Day 6 – Machine Learning Model Development
+
+### Status: Completed
+
+Developed three gradient boosting machine learning models
+for multi-series retail sales forecasting.
+
+### Models
+
+- Histogram Gradient Boosting
+- LightGBM
+- CatBoost
+
+### Feature Configuration
+
+- 46 original predictors
+- 6 categorical predictors
+- 40 numerical predictors
+- Logarithmic target transformation
+- Training-only category mappings
+
+### Model Evaluation
+
+All models are evaluated on the same 28,512 chronological
+validation observations and compared against the Day 5
+winning forecasting benchmark.
+
+### Results and Visualizations
+
+![Machine Learning Comparison](images/51_ml_rmsle_comparison.png)
+
+![Actual vs Predicted](images/53_ml_actual_vs_predicted.png)
+
+![Feature Importance](images/55_ml_feature_importance.png)
+
+### Documentation
+
+- [Machine Learning Models](docs/machine_learning_models.md)
+- [Model Comparison](reports/104_ml_model_comparison.csv)
+- [Baseline Improvement](reports/105_ml_baseline_improvement.csv)
+- [Feature Importance](reports/109_ml_feature_importance.csv)
+- [Day 6 Summary](reports/112_day6_summary.json)
+
 ## Technologies
 
 Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn,

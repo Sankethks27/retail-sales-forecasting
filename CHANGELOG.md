@@ -141,6 +141,31 @@ All notable project changes will be documented in this file.
 - Forecasting benchmark reproducibility.
 - Prevention of negative sales predictions.
 
+## Day 6 – Machine Learning Model Development
+
+### Added
+
+- Histogram Gradient Boosting forecasting.
+- LightGBM forecasting.
+- CatBoost forecasting.
+- Training-only categorical mappings.
+- Logarithmic target transformation.
+- Fixed-origin chronological validation.
+- Day 5 baseline performance comparison.
+- Forecast horizon and segment error analysis.
+- Permutation feature importance.
+- Three trained machine learning model bundles.
+- One local validation forecast artifact.
+- Fifteen machine learning reports.
+- Six visualization outputs.
+
+### Improved
+
+- Forecasting model reproducibility.
+- Memory-conscious model training.
+- Model artifact validation.
+- Predictor schema consistency.
+
 ### Next
 
-Day 6 – Machine Learning Model Development.
+Day 7 – Hyperparameter Tuning and Model Evaluation.

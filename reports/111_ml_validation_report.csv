@@ -1,0 +1,120 @@
+check,status
+Required file exists: development_features.parquet,Passed
+Required file exists: validation_features.parquet,Passed
+Required file exists: day5_validation_predictions.parquet,Passed
+Required file exists: 81_day4_summary.json,Passed
+Required file exists: 97_day5_summary.json,Passed
+Day 4: completed,Passed
+Day 4: validation passed,Passed
+Day 5: completed,Passed
+Day 5: validation passed,Passed
+Correct feature count,Passed
+Correct categorical feature count,Passed
+Correct numerical feature count,Passed
+Complete disjoint categorical and numeric schema,Passed
+Day 5 holdout remains untouched,Passed
+Day 5 validation period matches Day 6,Passed
+Forecast horizon matches Day 4 and Day 5,Passed
+Forecast begins immediately after training,Passed
+Correct training row count,Passed
+Correct validation row count,Passed
+Training date range correct,Passed
+Validation date range correct,Passed
+Training contains development observations only,Passed
+Validation partition correct,Passed
+No chronological overlap,Passed
+No overlapping record IDs,Passed
+Metadata excluded from model predictors,Passed
+training: required metadata present,Passed
+training: unique record IDs,Passed
+training: unique series-date keys,Passed
+training: valid sales target,Passed
+training: correct historical cutoff,Passed
+training: complete observed daily coverage,Passed
+training: full store-family coverage,Passed
+validation: required metadata present,Passed
+validation: unique record IDs,Passed
+validation: unique series-date keys,Passed
+validation: valid sales target,Passed
+validation: correct historical cutoff,Passed
+validation: complete observed daily coverage,Passed
+validation: full store-family coverage,Passed
+Validation history does not exceed forecast origin,Passed
+Validation contains all 16 calendar days,Passed
+Correct store count,Passed
+Correct family count,Passed
+Day 5 baseline prediction count correct,Passed
+Day 5 baseline identifiers unique,Passed
+Day 5 and Day 6 record IDs match,Passed
+Day 5 and Day 6 dates match,Passed
+Baseline alignment: store_nbr,Passed
+Baseline alignment: family,Passed
+Day 5 and Day 6 actual targets match,Passed
+Baseline predictions are valid,Passed
+store_nbr: supported categorical cardinality,Passed
+family: supported categorical cardinality,Passed
+city: supported categorical cardinality,Passed
+state: supported categorical cardinality,Passed
+store_type: supported categorical cardinality,Passed
+cluster: supported categorical cardinality,Passed
+Correct training predictor shape,Passed
+Correct validation predictor shape,Passed
+Training feature order preserved,Passed
+Validation feature order preserved,Passed
+training: no infinite numerical features,Passed
+training: categorical values represented,Passed
+validation: no infinite numerical features,Passed
+validation: categorical values represented,Passed
+Log-transformed target finite,Passed
+Log target transformation reversible,Passed
+Negative logarithmic forecasts clip to zero,Passed
+RMSLE formula independently validated,Passed
+Day 5 baseline RMSLE independently reproduced,Passed
+Three distinct machine learning configurations,Passed
+hist_gradient_boosting: correct forecast count,Passed
+hist_gradient_boosting: valid forecast values,Passed
+hist_gradient_boosting: saved model reproduces predictions,Passed
+hist_gradient_boosting: saved predictor schema preserved,Passed
+lightgbm: correct forecast count,Passed
+lightgbm: valid forecast values,Passed
+lightgbm: saved model reproduces predictions,Passed
+lightgbm: saved predictor schema preserved,Passed
+catboost: correct forecast count,Passed
+catboost: valid forecast values,Passed
+catboost: saved model reproduces predictions,Passed
+catboost: saved predictor schema preserved,Passed
+All three machine learning models trained,Passed
+All four methods evaluated on identical observations,Passed
+All primary evaluation metrics finite,Passed
+Complete horizon evaluation,Passed
+Complete store evaluation,Passed
+Complete family evaluation,Passed
+Importance calculated for every predictor,Passed
+Permutation importance values finite,Passed
+Saved prediction file has correct row count,Passed
+Saved prediction file contains all comparison models,Passed
+Saved forecast values preserved,Passed
+Saved identifiers and targets preserved,Passed
+hist_gradient_boosting: saved artifact exists,Passed
+lightgbm: saved artifact exists,Passed
+catboost: saved artifact exists,Passed
+All four machine learning artifacts generated,Passed
+Report exists: 98_ml_input_inventory.csv,Passed
+Report exists: 99_ml_partition_audit.csv,Passed
+Report exists: 100_ml_feature_schema.csv,Passed
+Report exists: 102_ml_model_configuration.csv,Passed
+Report exists: 103_ml_training_performance.csv,Passed
+Report exists: 104_ml_model_comparison.csv,Passed
+Report exists: 105_ml_baseline_improvement.csv,Passed
+Report exists: 106_ml_horizon_performance.csv,Passed
+Report exists: 107_ml_store_performance.csv,Passed
+Report exists: 108_ml_family_performance.csv,Passed
+Report exists: 109_ml_feature_importance.csv,Passed
+Report exists: 110_ml_artifact_manifest.csv,Passed
+Preprocessing configuration saved,Passed
+Chart exists: 51_ml_rmsle_comparison.png,Passed
+Chart exists: 52_ml_wape_comparison.png,Passed
+Chart exists: 53_ml_actual_vs_predicted.png,Passed
+Chart exists: 54_ml_horizon_performance.png,Passed
+Chart exists: 55_ml_feature_importance.png,Passed
+Chart exists: 56_ml_training_runtime.png,Passed

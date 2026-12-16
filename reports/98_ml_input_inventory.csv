@@ -1,0 +1,6 @@
+file,size_mb
+data/processed/development_features.parquet,121.603
+data/processed/validation_features.parquet,2.14
+data/forecast/day5_validation_predictions.parquet,0.598
+reports/81_day4_summary.json,0.005
+reports/97_day5_summary.json,0.002

@@ -1,0 +1,5 @@
+artifact,type,file,size_mb
+hist_gradient_boosting,Machine learning model,models/day6_hist_gradient_boosting.joblib,0.256
+lightgbm,Machine learning model,models/day6_lightgbm.joblib,0.654
+catboost,Machine learning model,models/day6_catboost.joblib,0.627
+validation_predictions,Forecasting predictions,data/forecast/day6_validation_predictions.parquet,0.972

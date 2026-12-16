@@ -1,0 +1,4 @@
+model,training_rows,predictors,training_seconds,prediction_seconds,negative_log_predictions,model_size_mb
+hist_gradient_boosting,648648,46,12.654969899973366,0.09046249999664724,869,0.256
+lightgbm,648648,46,16.204437699983828,0.26026040001306683,894,0.654
+catboost,648648,46,169.45425889996113,0.11305690003791824,1022,0.627

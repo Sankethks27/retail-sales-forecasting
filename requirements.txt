@@ -8,3 +8,7 @@ scikit-learn
 joblib
 pyarrow
 statsmodels
+lightgbm
+catboost
+joblib
+threadpoolctl
