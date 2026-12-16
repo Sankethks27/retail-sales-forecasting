@@ -1,0 +1,3 @@
+stage,model,origin,training_start,training_end,training_rows,training_days,fit_seconds,partitions,method,fitted_series,constant_series,fallback_series,forecast_rows
+holdout,lightgbm,2017-07-30,2016-07-31,2017-07-30,648648,364,24.647,"development,validation",weekday_mean_4w,0,0,0,28512
+final,lightgbm,2017-08-15,2016-08-16,2017-08-15,648648,364,33.344,"development,validation,holdout",weekday_mean_4w,0,0,0,28512

@@ -1,0 +1,4 @@
+method,model_name,RMSLE,improvement_vs_baseline_pct
+day5_baseline,weekday_mean_4w,0.531130405730008,0.0
+day7_tuned,lightgbm,0.40667046458066575,23.433028839363715
+champion,lightgbm,0.40667046458066575,23.433028839363715

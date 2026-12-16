@@ -1,0 +1,95 @@
+{
+    "project": "Retail Sales Forecasting",
+    "day": 8,
+    "stage": "Final Forecasting Model and Business Insights",
+    "status": "Completed",
+    "generated_at": "2026-12-16T12:06:54.470357+00:00",
+    "model_selection": {
+        "selection_metric": "RMSLE",
+        "cv_selected_configuration": "expanded_capacity",
+        "cv_mean_RMSLE": 0.3916901241325148,
+        "selected_ml_variant": "day7_tuned",
+        "selected_ml_model": "lightgbm",
+        "selected_ml_artifact": "models/day7_tuned_model.joblib",
+        "selected_ml_parameters": {
+            "n_estimators": 400,
+            "learning_rate": 0.05,
+            "num_leaves": 95,
+            "min_child_samples": 30,
+            "reg_lambda": 1.0,
+            "objective": "regression",
+            "n_jobs": 4,
+            "force_col_wise": true,
+            "verbosity": -1,
+            "random_state": 42
+        },
+        "selected_ml_validation_RMSLE": 0.3933207640317839,
+        "champion_variant": "day7_tuned",
+        "champion_model_name": "lightgbm",
+        "champion_artifact": "models/day7_tuned_model.joblib",
+        "champion_validation_RMSLE": 0.3933207640317839,
+        "baseline_model": "weekday_mean_4w",
+        "holdout_evaluated": false
+    },
+    "holdout_evaluated": true,
+    "holdout_used_for_selection": false,
+    "holdout_performance": {
+        "champion": {
+            "observations": 28512,
+            "MAE": 67.73993633771939,
+            "RMSE": 231.64999952886387,
+            "RMSLE": 0.40667046458066575,
+            "WAPE": 14.500900930267948,
+            "bias_percentage": 3.88704644444393
+        },
+        "baseline": {
+            "observations": 28512,
+            "MAE": 82.21212385040161,
+            "RMSE": 291.46242128615444,
+            "RMSLE": 0.531130405730008,
+            "WAPE": 17.598922108194714,
+            "bias_percentage": 0.6334953885667118
+        },
+        "selected_ml": {
+            "observations": 28512,
+            "MAE": 67.73993633771939,
+            "RMSE": 231.64999952886387,
+            "RMSLE": 0.40667046458066575,
+            "WAPE": 14.500900930267948,
+            "bias_percentage": 3.88704644444393
+        },
+        "improvement_vs_baseline_pct": 23.433028839363715
+    },
+    "forecast_configuration": {
+        "forecast_start": "2017-08-16",
+        "forecast_end": "2017-08-31",
+        "forecast_horizon_days": 16,
+        "forecast_rows": 28512,
+        "series": 1782,
+        "stores": 54,
+        "families": 33,
+        "total_predicted_sales": 12177472.18295028,
+        "future_actuals_available": false
+    },
+    "training_configuration": {
+        "window_calendar_days": 365,
+        "holdout_training_rows": 648648,
+        "final_training_rows": 648648,
+        "holdout_origin": "2017-07-30",
+        "final_origin": "2017-08-15"
+    },
+    "validation": {
+        "total_checks": 141,
+        "passed_checks": 141,
+        "failed_checks": 0
+    },
+    "artifacts": {
+        "reports_generated": 16,
+        "charts_generated": 6,
+        "deployment_metadata": "reports/141_final_deployment_metadata.json",
+        "model": "models/final_retail_sales_model.joblib",
+        "forecast": "data/forecast/final_forecast.parquet",
+        "submission": "data/forecast/submission.csv"
+    },
+    "next_stage": "Day 9 \u2013 Streamlit Application and Deployment"
+}

@@ -190,6 +190,19 @@ All notable project changes will be documented in this file.
 - Independent forecasting evaluation.
 - Preservation of the strongest existing model.
 
-### Next
+## Day 8 – Final Forecasting Model and Business Insights
+
+### Added
+
+- Independent chronological holdout evaluation.
+- Final forecasting model refit.
+- Sixteen-day retail sales forecasts.
+- Kaggle-compatible submission file.
+- Store and product-family forecasting reports.
+- Six business and evaluation visualizations.
+- Final model persistence and deployment metadata.
+- Automated artifact and forecasting validation.
+
+### Completed
 
 Day 8 – Final Forecasting Model and Business Insights.

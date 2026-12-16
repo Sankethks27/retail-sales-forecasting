@@ -487,6 +487,47 @@ and Day 6 untuned machine learning model.
 - [Model Selection Decision](reports/126_model_selection_decision.json)
 - [Day 7 Summary](reports/128_day7_summary.json)
 
+## Day 8 – Final Forecasting Model and Business Insights
+
+### Completed Tasks
+
+- Preserved the forecasting champion selected on Day 7.
+- Evaluated the model on an independent 16-day holdout dataset.
+- Retrained the selected machine learning configuration.
+- Generated final sales forecasts for August 16–31, 2017.
+- Produced 28,512 store-family-date forecasts.
+- Generated a Kaggle-compatible submission file.
+- Analyzed daily, store-level and product-family forecasts.
+- Saved the final model and deployment metadata.
+- Generated 16 reports and six visualizations.
+- Validated forecasting and model persistence artifacts.
+
+### Forecasting Configuration
+
+| Parameter | Value |
+|---|---:|
+| Stores | 54 |
+| Product families | 33 |
+| Forecasting series | 1,782 |
+| Input predictors | 46 |
+| Forecast horizon | 16 days |
+| Final forecast rows | 28,512 |
+| Primary evaluation metric | RMSLE |
+
+### Results
+
+Actual independent holdout performance and business
+forecasting insights are documented in:
+
+- `reports/132_holdout_model_performance.csv`
+- `reports/141_final_deployment_metadata.json`
+- `reports/144_day8_summary.json`
+- `docs/day8_forecasting_summary.md`
+
+### Status
+
+Day 8 – Completed.
+
 ## Technologies
 
 Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn,

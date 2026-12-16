@@ -1,0 +1,142 @@
+check,status
+Required file: 81_day4_summary.json,Passed
+Required file: 97_day5_summary.json,Passed
+Required file: 112_day6_summary.json,Passed
+Required file: 126_model_selection_decision.json,Passed
+Required file: 128_day7_summary.json,Passed
+Required file: development_features.parquet,Passed
+Required file: validation_features.parquet,Passed
+Required file: holdout_features.parquet,Passed
+Required file: future_features.parquet,Passed
+Required file: day7_validation_predictions.parquet,Passed
+Required file: sample_submission.csv,Passed
+Day 4 completed,Passed
+Day 4 checks passed,Passed
+Day 5 completed,Passed
+Day 5 checks passed,Passed
+Day 6 completed,Passed
+Day 6 checks passed,Passed
+Day 7 completed,Passed
+Day 7 checks passed,Passed
+Original 46-predictor schema,Passed
+Schema unchanged on Day 7,Passed
+Target and metadata excluded,Passed
+Decision matches Day 7 summary,Passed
+Holdout not evaluated on Day 7,Passed
+Selected Day 7 model artifact exists,Passed
+Supported ML and baseline,Passed
+Valid selected ML variant,Passed
+Champion variant consistent,Passed
+Champion name consistent,Passed
+Baseline matches Day 5,Passed
+Perfect RMSLE is zero,Passed
+Log transform inversion,Passed
+Zero-volume WAPE undefined,Passed
+Prior validation size and IDs,Passed
+Prior July validation dates,Passed
+Day 5 score reproduced,Passed
+Selected ML score reproduced,Passed
+Champion score reproduced,Passed
+Champion is no worse on July validation,Passed
+holdout: row count,Passed
+holdout: unique IDs and series-date keys,Passed
+holdout: partition labels,Passed
+holdout: dates match 16-day forecast horizon,Passed
+holdout: all 1782 series per date,Passed
+holdout: leakage-safe history,Passed
+Holdout sales excluded from inference frame,Passed
+holdout: development partition labels,Passed
+holdout: validation partition labels,Passed
+holdout: recent row count,Passed
+holdout: correct training boundaries,Passed
+"holdout: 364 observed days, complete series",Passed
+holdout: unique historical keys,Passed
+holdout: valid historical sales,Passed
+holdout: feature history cutoffs,Passed
+holdout: training categorial values known,Passed
+holdout: forecast categorical values known,Passed
+holdout: ML predictions valid,Passed
+holdout: baseline history ends at origin,Passed
+holdout: baseline history sales valid,Passed
+holdout: baseline series count,Passed
+holdout: baseline forecast matrix valid,Passed
+holdout: baseline keys match forecast rows,Passed
+Holdout prediction rows finalized before target read,Passed
+Holdout targets have unique IDs,Passed
+All holdout targets matched,Passed
+All holdout comparisons score identical rows,Passed
+All overall holdout metrics finite,Passed
+Day 7 champion not switched,Passed
+All horizon groups evaluated,Passed
+All stores evaluated,Passed
+All families evaluated,Passed
+Holdout forecasts saved,Passed
+future: row count,Passed
+future: unique IDs and series-date keys,Passed
+future: partition labels,Passed
+future: dates match 16-day forecast horizon,Passed
+future: all 1782 series per date,Passed
+future: leakage-safe history,Passed
+Future target is entirely unknown,Passed
+final: development partition labels,Passed
+final: validation partition labels,Passed
+final: holdout partition labels,Passed
+final: recent row count,Passed
+final: correct training boundaries,Passed
+"final: 364 observed days, complete series",Passed
+final: unique historical keys,Passed
+final: valid historical sales,Passed
+final: feature history cutoffs,Passed
+final: training categorial values known,Passed
+final: forecast categorical values known,Passed
+final: ML predictions valid,Passed
+final: baseline history ends at origin,Passed
+final: baseline history sales valid,Passed
+final: baseline series count,Passed
+final: baseline forecast matrix valid,Passed
+final: baseline keys match forecast rows,Passed
+"Future exactly 28,512 unique IDs",Passed
+All future predictions finite,Passed
+All future predictions nonnegative,Passed
+Locked champion used for future,Passed
+No actual sales in forecast,Passed
+Sample submission schema and row count,Passed
+Future IDs equal sample IDs,Passed
+Submission schema and exact sample order,Passed
+Submission has valid predictions,Passed
+Submission reloaded correctly,Passed
+Forecast parquet readback,Passed
+daily: aggregate reconciles to total,Passed
+store: aggregate reconciles to total,Passed
+family: aggregate reconciles to total,Passed
+All business aggregation groups,Passed
+Final model schema and champion preserved,Passed
+Reloaded ML model reproduces forecasts,Passed
+Artifact created: day8_holdout_predictions.parquet,Passed
+Artifact created: final_forecast.parquet,Passed
+Artifact created: submission.csv,Passed
+Artifact created: final_retail_sales_model.joblib,Passed
+Artifact created: 63_holdout_model_comparison.png,Passed
+Artifact created: 64_holdout_daily_forecasts.png,Passed
+Artifact created: 65_holdout_horizon_rmsle.png,Passed
+Artifact created: 66_future_daily_forecast.png,Passed
+Artifact created: 67_future_top_families.png,Passed
+Artifact created: 68_future_top_stores.png,Passed
+Artifact created: 129_day8_input_inventory.csv,Passed
+Artifact created: 131_final_refit_audit.csv,Passed
+Artifact created: 132_holdout_model_performance.csv,Passed
+Artifact created: 133_holdout_horizon_performance.csv,Passed
+Artifact created: 134_holdout_store_performance.csv,Passed
+Artifact created: 135_holdout_family_performance.csv,Passed
+Artifact created: 136_future_daily_forecast.csv,Passed
+Artifact created: 137_future_store_forecast.csv,Passed
+Artifact created: 138_future_family_forecast.csv,Passed
+Artifact created: 139_future_forecast_quality.csv,Passed
+Artifact created: 142_holdout_baseline_improvement.csv,Passed
+Artifact created: 130_model_selection_lock.json,Passed
+Holdout evaluated before final refit,Passed
+Exactly same forecast method as Day 7,Passed
+Training audit retains correct endpoints,Passed
+Deployment metadata roundtrip,Passed
+Manifest hashes correct,Passed
+All reports 129–142 exist,Passed

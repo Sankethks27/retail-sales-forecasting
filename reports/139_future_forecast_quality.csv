@@ -1,0 +1,8 @@
+metric,value
+forecast_rows,28512.0
+forecast_days,16.0
+unique_series,1782.0
+missing_predictions,0.0
+negative_predictions,0.0
+zero_predictions,1109.0
+total_predicted_sales_quantity,12177472.18295028
