@@ -1,0 +1,5 @@
+file,size_mb,exists
+data/processed/train_processed.parquet,22.113,True
+data/processed/test_processed.parquet,0.2,True
+reports/34_day2_summary.json,0.003,True
+reports/68_day3_summary.json,0.008,True

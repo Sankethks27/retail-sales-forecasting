@@ -91,6 +91,31 @@ All notable project changes will be documented in this file.
 - Added Statsmodels to project dependencies.
 - Updated README with exploratory analysis findings.
 
+## Day 4 – Time Series Feature Engineering
+
+### Added
+
+- Forecast-safe feature engineering pipeline.
+- Calendar and cyclical features.
+- Promotional features.
+- Store and product-family predictors.
+- Six historical sales lag features.
+- Sixteen historical rolling statistics.
+- Four chronological machine learning datasets.
+- Feature dictionary and data type documentation.
+- Historical feature missingness analysis.
+- Forecast cutoff validation.
+- Synthetic feature engineering tests.
+- Forecast-origin leakage tests.
+- Thirteen reports and four visualization outputs.
+
+### Improved
+
+- Calendar-aware historical sales alignment.
+- Distinction between missing observations and zero sales.
+- Memory-efficient processing through store-level batches.
+- Reproducible forecasting feature schema.
+
 ### Next
 
-Day 4 – Time Series Feature Engineering.
+- Day 5 – Baseline and Statistical Forecasting.

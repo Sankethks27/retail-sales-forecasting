@@ -1,0 +1,47 @@
+feature,group,availability,description,dtype,role
+store_nbr,Store and family,Store metadata,Store or product-family attribute: store_nbr,int32,categorical
+family,Store and family,Store metadata,Store or product-family attribute: family,string,categorical
+city,Store and family,Store metadata,Store or product-family attribute: city,string,categorical
+state,Store and family,Store metadata,Store or product-family attribute: state,string,categorical
+store_type,Store and family,Store metadata,Store or product-family attribute: store_type,string,categorical
+cluster,Store and family,Store metadata,Store or product-family attribute: cluster,int32,categorical
+onpromotion,Promotion,Provided promotion information,Promotional activity: onpromotion,int32,numeric
+has_promotion,Promotion,Provided promotion information,Promotional activity: has_promotion,int8,numeric
+log_onpromotion,Promotion,Provided promotion information,Promotional activity: log_onpromotion,float32,numeric
+year,Calendar,Known calendar date,Calendar-derived feature: year,int16,numeric
+month,Calendar,Known calendar date,Calendar-derived feature: month,int8,numeric
+day,Calendar,Known calendar date,Calendar-derived feature: day,int8,numeric
+day_of_week,Calendar,Known calendar date,Calendar-derived feature: day_of_week,int8,numeric
+quarter,Calendar,Known calendar date,Calendar-derived feature: quarter,int8,numeric
+week_of_year,Calendar,Known calendar date,Calendar-derived feature: week_of_year,int16,numeric
+is_weekend,Calendar,Known calendar date,Calendar-derived feature: is_weekend,int8,numeric
+is_month_start,Calendar,Known calendar date,Calendar-derived feature: is_month_start,int8,numeric
+is_month_end,Calendar,Known calendar date,Calendar-derived feature: is_month_end,int8,numeric
+is_payday,Calendar,Known calendar date,Calendar-derived feature: is_payday,int8,numeric
+days_since_start,Calendar,Known calendar date,Calendar-derived feature: days_since_start,int32,numeric
+day_of_week_sin,Calendar,Known calendar date,Calendar-derived feature: day_of_week_sin,float32,numeric
+day_of_week_cos,Calendar,Known calendar date,Calendar-derived feature: day_of_week_cos,float32,numeric
+day_of_year_sin,Calendar,Known calendar date,Calendar-derived feature: day_of_year_sin,float32,numeric
+day_of_year_cos,Calendar,Known calendar date,Calendar-derived feature: day_of_year_cos,float32,numeric
+sales_lag_16,Sales lag,Target date minus 16 days,Sales observed 16 calendar days earlier,float32,numeric
+sales_lag_21,Sales lag,Target date minus 21 days,Sales observed 21 calendar days earlier,float32,numeric
+sales_lag_28,Sales lag,Target date minus 28 days,Sales observed 28 calendar days earlier,float32,numeric
+sales_lag_56,Sales lag,Target date minus 56 days,Sales observed 56 calendar days earlier,float32,numeric
+sales_lag_84,Sales lag,Target date minus 84 days,Sales observed 84 calendar days earlier,float32,numeric
+sales_lag_364,Sales lag,Target date minus 364 days,Sales observed 364 calendar days earlier,float32,numeric
+sales_roll_mean_7,Rolling statistics,Ends 16 calendar days before target,Historical 7-day mean,float32,numeric
+sales_roll_std_7,Rolling statistics,Ends 16 calendar days before target,Historical 7-day std,float32,numeric
+sales_roll_count_7,Rolling statistics,Ends 16 calendar days before target,Historical 7-day count,int16,numeric
+sales_roll_zero_share_7,Rolling statistics,Ends 16 calendar days before target,Historical 7-day zero_share,float32,numeric
+sales_roll_mean_14,Rolling statistics,Ends 16 calendar days before target,Historical 14-day mean,float32,numeric
+sales_roll_std_14,Rolling statistics,Ends 16 calendar days before target,Historical 14-day std,float32,numeric
+sales_roll_count_14,Rolling statistics,Ends 16 calendar days before target,Historical 14-day count,int16,numeric
+sales_roll_zero_share_14,Rolling statistics,Ends 16 calendar days before target,Historical 14-day zero_share,float32,numeric
+sales_roll_mean_28,Rolling statistics,Ends 16 calendar days before target,Historical 28-day mean,float32,numeric
+sales_roll_std_28,Rolling statistics,Ends 16 calendar days before target,Historical 28-day std,float32,numeric
+sales_roll_count_28,Rolling statistics,Ends 16 calendar days before target,Historical 28-day count,int16,numeric
+sales_roll_zero_share_28,Rolling statistics,Ends 16 calendar days before target,Historical 28-day zero_share,float32,numeric
+sales_roll_mean_56,Rolling statistics,Ends 16 calendar days before target,Historical 56-day mean,float32,numeric
+sales_roll_std_56,Rolling statistics,Ends 16 calendar days before target,Historical 56-day std,float32,numeric
+sales_roll_count_56,Rolling statistics,Ends 16 calendar days before target,Historical 56-day count,int16,numeric
+sales_roll_zero_share_56,Rolling statistics,Ends 16 calendar days before target,Historical 56-day zero_share,float32,numeric

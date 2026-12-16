@@ -1,0 +1,11 @@
+test,status
+Observed zero sales preserved,Passed
+Calendar gap preserved in lag feature,Passed
+Rolling count excludes missing observations,Passed
+Rolling mean mathematically correct,Passed
+Rolling standard deviation correct,Passed
+Zero-sales share calculated correctly,Passed
+Product families calculated independently,Passed
+validation: future sales cannot influence history features,Passed
+holdout: future sales cannot influence history features,Passed
+future: future sales cannot influence history features,Passed

@@ -1,0 +1,25 @@
+partition,feature,missing_count,available_count,missing_percentage,available_percentage,group
+development,sales_lag_16,35640,2908224,1.2106537530266344,98.78934624697337,Sales lag
+development,sales_lag_21,44550,2899314,1.513317191283293,98.48668280871671,Sales lag
+development,sales_lag_28,57024,2886840,1.937046004842615,98.06295399515739,Sales lag
+development,sales_lag_56,106920,2836944,3.6319612590799033,96.3680387409201,Sales lag
+development,sales_lag_84,156816,2787048,5.326876513317191,94.67312348668281,Sales lag
+development,sales_lag_364,652212,2291652,22.15496368038741,77.84503631961259,Sales lag
+validation,sales_lag_16,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_21,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_28,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_56,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_84,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_364,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_16,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_21,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_28,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_56,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_84,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_364,0,28512,0.0,100.0,Sales lag
+future,sales_lag_16,0,28512,0.0,100.0,Sales lag
+future,sales_lag_21,0,28512,0.0,100.0,Sales lag
+future,sales_lag_28,0,28512,0.0,100.0,Sales lag
+future,sales_lag_56,0,28512,0.0,100.0,Sales lag
+future,sales_lag_84,0,28512,0.0,100.0,Sales lag
+future,sales_lag_364,0,28512,0.0,100.0,Sales lag

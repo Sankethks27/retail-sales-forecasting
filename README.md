@@ -76,7 +76,7 @@ Dataset use is subject to the original competition rules.
 | Day 1 | Project setup and data understanding | Completed |
 | Day 2 | Data cleaning and preprocessing | Completed |
 | Day 3 | Exploratory data analysis | Completed |
-| Day 4 | Time series feature engineering | Upcoming |
+| Day 4 | Time series feature engineering | Completed |
 | Day 5 | Statistical forecasting | Upcoming |
 | Day 6 | Machine learning forecasting | Upcoming |
 | Day 7 | Hyperparameter optimization | Upcoming |
@@ -293,6 +293,67 @@ origin and the sixteen-day forecasting horizon.
 
 Observational relationships are not interpreted as
 causal effects.
+
+## Day 4 – Time Series Feature Engineering
+
+### Status: Completed
+
+Developed a forecast-safe feature engineering pipeline
+for the 16-day retail sales forecasting task.
+
+### Implemented Features
+
+- Store and product-family information
+- Calendar and cyclical time features
+- Promotional activity features
+- Historical sales lag features
+- Rolling means and standard deviations
+- Historical observation counts
+- Historical zero-sales proportions
+
+### Feature Summary
+
+| Feature Category | Count |
+|---|---:|
+| Store and family | 6 |
+| Promotion | 3 |
+| Calendar | 15 |
+| Historical lags | 6 |
+| Rolling statistics | 16 |
+| Total Predictors | 46 |
+
+### Forecasting Datasets
+
+| Dataset | Records |
+|---|---:|
+| Development | 2,943,864 |
+| Validation | 28,512 |
+| Holdout | 28,512 |
+| Future Forecast | 28,512 |
+
+### Data Leakage Prevention
+
+Historical sales features use observations at least
+16 calendar days before the target date.
+
+The development, validation, holdout and future partitions
+remain chronologically separated.
+
+### Feature Engineering Results
+
+![Feature Distribution](images/41_feature_group_distribution.png)
+
+![Sales Lag Availability](images/42_sales_lag_availability.png)
+
+![Rolling Feature Availability](images/43_rolling_feature_availability.png)
+
+### Documentation
+
+- [Feature Engineering Documentation](docs/feature_engineering.md)
+- [Feature Dictionary](reports/71_feature_dictionary.csv)
+- [Leakage Tests](reports/78_feature_leakage_tests.csv)
+- [Validation Report](reports/80_feature_validation_report.csv)
+- [Day 4 Summary](reports/81_day4_summary.json)
 
 ## Technologies
 

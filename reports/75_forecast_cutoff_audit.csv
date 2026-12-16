@@ -1,0 +1,5 @@
+partition,target_start,target_end,earliest_history_cutoff,latest_history_cutoff,forecast_origin,forecast_horizon_days,cutoff_safe
+development,2013-01-01,2017-07-14,2012-12-16,2017-06-28,,16,True
+validation,2017-07-15,2017-07-30,2017-06-29,2017-07-14,2017-07-14,16,True
+holdout,2017-07-31,2017-08-15,2017-07-15,2017-07-30,2017-07-30,16,True
+future,2017-08-16,2017-08-31,2017-07-31,2017-08-15,2017-08-15,16,True

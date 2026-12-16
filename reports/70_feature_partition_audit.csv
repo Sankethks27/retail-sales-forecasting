@@ -1,0 +1,5 @@
+partition,start_date,end_date,rows,observed_days,unique_series
+development,2013-01-01,2017-07-14,2943864,1652,1782
+validation,2017-07-15,2017-07-30,28512,16,1782
+holdout,2017-07-31,2017-08-15,28512,16,1782
+future,2017-08-16,2017-08-31,28512,16,1782

@@ -1,0 +1,116 @@
+check,status
+Input exists: train_processed.parquet,Passed
+Input exists: test_processed.parquet,Passed
+Input exists: 34_day2_summary.json,Passed
+Input exists: 68_day3_summary.json,Passed
+Previous stage completed: 34_day2_summary.json,Passed
+Previous stage completed: 68_day3_summary.json,Passed
+Required training columns available; missing: [],Passed
+Required future columns available; missing: [],Passed
+Future input does not contain sales,Passed
+Historical record count,Passed
+Future record count,Passed
+Required values present: historical,Passed
+Calendar dates valid: historical,Passed
+Valid id: historical,Passed
+Valid store_nbr: historical,Passed
+Valid cluster: historical,Passed
+Valid onpromotion: historical,Passed
+Required values present: future,Passed
+Calendar dates valid: future,Passed
+Valid id: future,Passed
+Valid store_nbr: future,Passed
+Valid cluster: future,Passed
+Valid onpromotion: future,Passed
+No duplicate historical series-date keys,Passed
+No duplicate future series-date keys,Passed
+Historical IDs are unique,Passed
+Future IDs are unique,Passed
+Historical and future IDs disjoint,Passed
+Historical sales finite and non-negative,Passed
+Future sales completely unknown,Passed
+Expected number of stores,Passed
+Expected number of families,Passed
+Future store identifiers match history,Passed
+Future families match history,Passed
+Expected historical series count,Passed
+Expected future series count,Passed
+Complete series coverage on observed historical dates,Passed
+Complete series coverage on future dates,Passed
+Historical partition labels valid,Passed
+Future partition label valid,Passed
+development: correct row count,Passed
+development: correct date range,Passed
+validation: correct row count,Passed
+validation: correct date range,Passed
+validation: 16 complete calendar days,Passed
+holdout: correct row count,Passed
+holdout: correct date range,Passed
+holdout: 16 complete calendar days,Passed
+future: correct row count,Passed
+future: correct date range,Passed
+future: 16 complete calendar days,Passed
+All feature names unique,Passed
+Expected predictor count,Passed
+Target and metadata excluded from predictors,Passed
+All sales lags are forecast-safe,Passed
+Observed zero sales preserved,Passed
+Calendar gap preserved in lag feature,Passed
+Rolling count excludes missing observations,Passed
+Rolling mean mathematically correct,Passed
+Rolling standard deviation correct,Passed
+Zero-sales share calculated correctly,Passed
+Product families calculated independently,Passed
+validation: sample forecast window nonempty,Passed
+validation: future sales cannot influence history features,Passed
+holdout: sample forecast window nonempty,Passed
+holdout: future sales cannot influence history features,Passed
+future: sample forecast window nonempty,Passed
+future: future sales cannot influence history features,Passed
+Ten synthetic and leakage tests executed,Passed
+Dataset contains 46 predictors and 5 metadata columns,Passed
+Feature generation preserves sample row count,Passed
+Feature and metadata order correct,Passed
+All stores processed successfully,Passed
+All feature output partitions produced,Passed
+All stores passed numerical and cutoff validations,Passed
+development: expected written row count,Passed
+development: consistent saved feature schema,Passed
+"development: IDs, dates and targets preserved",Passed
+development: correct target availability,Passed
+validation: expected written row count,Passed
+validation: consistent saved feature schema,Passed
+"validation: IDs, dates and targets preserved",Passed
+validation: correct target availability,Passed
+holdout: expected written row count,Passed
+holdout: consistent saved feature schema,Passed
+"holdout: IDs, dates and targets preserved",Passed
+holdout: correct target availability,Passed
+future: expected written row count,Passed
+future: consistent saved feature schema,Passed
+"future: IDs, dates and targets preserved",Passed
+future: correct target availability,Passed
+Feature missingness report complete,Passed
+Missingness percentages valid,Passed
+All forecast partition cutoffs safe,Passed
+Report generated: 69_feature_input_inventory.csv,Passed
+Report generated: 70_feature_partition_audit.csv,Passed
+Report generated: 71_feature_dictionary.csv,Passed
+Report generated: 72_feature_group_summary.csv,Passed
+Report generated: 73_feature_data_types.csv,Passed
+Report generated: 74_feature_missingness.csv,Passed
+Report generated: 75_forecast_cutoff_audit.csv,Passed
+Report generated: 76_sales_lag_coverage.csv,Passed
+Report generated: 77_rolling_feature_coverage.csv,Passed
+Report generated: 78_feature_leakage_tests.csv,Passed
+Report generated: 79_feature_artifact_manifest.csv,Passed
+Chart generated: 41_feature_group_distribution.png,Passed
+Chart generated: 42_sales_lag_availability.png,Passed
+Chart generated: 43_rolling_feature_availability.png,Passed
+Chart generated: 44_development_feature_missingness.png,Passed
+Feature artifact exists: development_features.parquet,Passed
+Feature artifact exists: validation_features.parquet,Passed
+Feature artifact exists: holdout_features.parquet,Passed
+Feature artifact exists: future_features.parquet,Passed
+All synthetic and leakage tests passed,Passed
+All feature data types documented,Passed

@@ -1,0 +1,185 @@
+partition,feature,missing_count,available_count,missing_percentage,available_percentage,group
+development,store_nbr,0,2943864,0.0,100.0,Store and family
+development,family,0,2943864,0.0,100.0,Store and family
+development,city,0,2943864,0.0,100.0,Store and family
+development,state,0,2943864,0.0,100.0,Store and family
+development,store_type,0,2943864,0.0,100.0,Store and family
+development,cluster,0,2943864,0.0,100.0,Store and family
+development,onpromotion,0,2943864,0.0,100.0,Promotion
+development,has_promotion,0,2943864,0.0,100.0,Promotion
+development,log_onpromotion,0,2943864,0.0,100.0,Promotion
+development,year,0,2943864,0.0,100.0,Calendar
+development,month,0,2943864,0.0,100.0,Calendar
+development,day,0,2943864,0.0,100.0,Calendar
+development,day_of_week,0,2943864,0.0,100.0,Calendar
+development,quarter,0,2943864,0.0,100.0,Calendar
+development,week_of_year,0,2943864,0.0,100.0,Calendar
+development,is_weekend,0,2943864,0.0,100.0,Calendar
+development,is_month_start,0,2943864,0.0,100.0,Calendar
+development,is_month_end,0,2943864,0.0,100.0,Calendar
+development,is_payday,0,2943864,0.0,100.0,Calendar
+development,days_since_start,0,2943864,0.0,100.0,Calendar
+development,day_of_week_sin,0,2943864,0.0,100.0,Calendar
+development,day_of_week_cos,0,2943864,0.0,100.0,Calendar
+development,day_of_year_sin,0,2943864,0.0,100.0,Calendar
+development,day_of_year_cos,0,2943864,0.0,100.0,Calendar
+development,sales_lag_16,35640,2908224,1.2106537530266344,98.78934624697337,Sales lag
+development,sales_lag_21,44550,2899314,1.513317191283293,98.48668280871671,Sales lag
+development,sales_lag_28,57024,2886840,1.937046004842615,98.06295399515739,Sales lag
+development,sales_lag_56,106920,2836944,3.6319612590799033,96.3680387409201,Sales lag
+development,sales_lag_84,156816,2787048,5.326876513317191,94.67312348668281,Sales lag
+development,sales_lag_364,652212,2291652,22.15496368038741,77.84503631961259,Sales lag
+development,sales_roll_mean_7,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_std_7,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_count_7,0,2943864,0.0,100.0,Rolling statistics
+development,sales_roll_zero_share_7,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_mean_14,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_std_14,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_count_14,0,2943864,0.0,100.0,Rolling statistics
+development,sales_roll_zero_share_14,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_mean_28,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_std_28,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_count_28,0,2943864,0.0,100.0,Rolling statistics
+development,sales_roll_zero_share_28,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_mean_56,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_std_56,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+development,sales_roll_count_56,0,2943864,0.0,100.0,Rolling statistics
+development,sales_roll_zero_share_56,28512,2915352,0.9685230024213075,99.0314769975787,Rolling statistics
+validation,store_nbr,0,28512,0.0,100.0,Store and family
+validation,family,0,28512,0.0,100.0,Store and family
+validation,city,0,28512,0.0,100.0,Store and family
+validation,state,0,28512,0.0,100.0,Store and family
+validation,store_type,0,28512,0.0,100.0,Store and family
+validation,cluster,0,28512,0.0,100.0,Store and family
+validation,onpromotion,0,28512,0.0,100.0,Promotion
+validation,has_promotion,0,28512,0.0,100.0,Promotion
+validation,log_onpromotion,0,28512,0.0,100.0,Promotion
+validation,year,0,28512,0.0,100.0,Calendar
+validation,month,0,28512,0.0,100.0,Calendar
+validation,day,0,28512,0.0,100.0,Calendar
+validation,day_of_week,0,28512,0.0,100.0,Calendar
+validation,quarter,0,28512,0.0,100.0,Calendar
+validation,week_of_year,0,28512,0.0,100.0,Calendar
+validation,is_weekend,0,28512,0.0,100.0,Calendar
+validation,is_month_start,0,28512,0.0,100.0,Calendar
+validation,is_month_end,0,28512,0.0,100.0,Calendar
+validation,is_payday,0,28512,0.0,100.0,Calendar
+validation,days_since_start,0,28512,0.0,100.0,Calendar
+validation,day_of_week_sin,0,28512,0.0,100.0,Calendar
+validation,day_of_week_cos,0,28512,0.0,100.0,Calendar
+validation,day_of_year_sin,0,28512,0.0,100.0,Calendar
+validation,day_of_year_cos,0,28512,0.0,100.0,Calendar
+validation,sales_lag_16,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_21,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_28,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_56,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_84,0,28512,0.0,100.0,Sales lag
+validation,sales_lag_364,0,28512,0.0,100.0,Sales lag
+validation,sales_roll_mean_7,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_std_7,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_count_7,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_zero_share_7,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_mean_14,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_std_14,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_count_14,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_zero_share_14,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_mean_28,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_std_28,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_count_28,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_zero_share_28,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_mean_56,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_std_56,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_count_56,0,28512,0.0,100.0,Rolling statistics
+validation,sales_roll_zero_share_56,0,28512,0.0,100.0,Rolling statistics
+holdout,store_nbr,0,28512,0.0,100.0,Store and family
+holdout,family,0,28512,0.0,100.0,Store and family
+holdout,city,0,28512,0.0,100.0,Store and family
+holdout,state,0,28512,0.0,100.0,Store and family
+holdout,store_type,0,28512,0.0,100.0,Store and family
+holdout,cluster,0,28512,0.0,100.0,Store and family
+holdout,onpromotion,0,28512,0.0,100.0,Promotion
+holdout,has_promotion,0,28512,0.0,100.0,Promotion
+holdout,log_onpromotion,0,28512,0.0,100.0,Promotion
+holdout,year,0,28512,0.0,100.0,Calendar
+holdout,month,0,28512,0.0,100.0,Calendar
+holdout,day,0,28512,0.0,100.0,Calendar
+holdout,day_of_week,0,28512,0.0,100.0,Calendar
+holdout,quarter,0,28512,0.0,100.0,Calendar
+holdout,week_of_year,0,28512,0.0,100.0,Calendar
+holdout,is_weekend,0,28512,0.0,100.0,Calendar
+holdout,is_month_start,0,28512,0.0,100.0,Calendar
+holdout,is_month_end,0,28512,0.0,100.0,Calendar
+holdout,is_payday,0,28512,0.0,100.0,Calendar
+holdout,days_since_start,0,28512,0.0,100.0,Calendar
+holdout,day_of_week_sin,0,28512,0.0,100.0,Calendar
+holdout,day_of_week_cos,0,28512,0.0,100.0,Calendar
+holdout,day_of_year_sin,0,28512,0.0,100.0,Calendar
+holdout,day_of_year_cos,0,28512,0.0,100.0,Calendar
+holdout,sales_lag_16,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_21,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_28,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_56,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_84,0,28512,0.0,100.0,Sales lag
+holdout,sales_lag_364,0,28512,0.0,100.0,Sales lag
+holdout,sales_roll_mean_7,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_std_7,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_count_7,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_zero_share_7,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_mean_14,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_std_14,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_count_14,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_zero_share_14,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_mean_28,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_std_28,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_count_28,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_zero_share_28,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_mean_56,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_std_56,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_count_56,0,28512,0.0,100.0,Rolling statistics
+holdout,sales_roll_zero_share_56,0,28512,0.0,100.0,Rolling statistics
+future,store_nbr,0,28512,0.0,100.0,Store and family
+future,family,0,28512,0.0,100.0,Store and family
+future,city,0,28512,0.0,100.0,Store and family
+future,state,0,28512,0.0,100.0,Store and family
+future,store_type,0,28512,0.0,100.0,Store and family
+future,cluster,0,28512,0.0,100.0,Store and family
+future,onpromotion,0,28512,0.0,100.0,Promotion
+future,has_promotion,0,28512,0.0,100.0,Promotion
+future,log_onpromotion,0,28512,0.0,100.0,Promotion
+future,year,0,28512,0.0,100.0,Calendar
+future,month,0,28512,0.0,100.0,Calendar
+future,day,0,28512,0.0,100.0,Calendar
+future,day_of_week,0,28512,0.0,100.0,Calendar
+future,quarter,0,28512,0.0,100.0,Calendar
+future,week_of_year,0,28512,0.0,100.0,Calendar
+future,is_weekend,0,28512,0.0,100.0,Calendar
+future,is_month_start,0,28512,0.0,100.0,Calendar
+future,is_month_end,0,28512,0.0,100.0,Calendar
+future,is_payday,0,28512,0.0,100.0,Calendar
+future,days_since_start,0,28512,0.0,100.0,Calendar
+future,day_of_week_sin,0,28512,0.0,100.0,Calendar
+future,day_of_week_cos,0,28512,0.0,100.0,Calendar
+future,day_of_year_sin,0,28512,0.0,100.0,Calendar
+future,day_of_year_cos,0,28512,0.0,100.0,Calendar
+future,sales_lag_16,0,28512,0.0,100.0,Sales lag
+future,sales_lag_21,0,28512,0.0,100.0,Sales lag
+future,sales_lag_28,0,28512,0.0,100.0,Sales lag
+future,sales_lag_56,0,28512,0.0,100.0,Sales lag
+future,sales_lag_84,0,28512,0.0,100.0,Sales lag
+future,sales_lag_364,0,28512,0.0,100.0,Sales lag
+future,sales_roll_mean_7,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_std_7,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_count_7,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_zero_share_7,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_mean_14,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_std_14,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_count_14,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_zero_share_14,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_mean_28,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_std_28,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_count_28,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_zero_share_28,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_mean_56,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_std_56,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_count_56,0,28512,0.0,100.0,Rolling statistics
+future,sales_roll_zero_share_56,0,28512,0.0,100.0,Rolling statistics
